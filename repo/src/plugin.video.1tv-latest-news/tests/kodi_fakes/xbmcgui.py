@@ -6,6 +6,8 @@ notifications = []
 class ListItem(object):
     def __init__(self, label='', label2='', path='', offscreen=False):
         self.label = label
+        self.path = path
+        self.info = InfoTagVideo()
         self.properties = {}
         self.art = {}
         self.mime = None
@@ -28,6 +30,17 @@ class ListItem(object):
 
     def setContentLookup(self, enable):
         self.content_lookup = enable
+
+    def getVideoInfoTag(self):
+        return self.info
+
+
+class InfoTagVideo(object):
+    def __init__(self):
+        self.plot = ''
+
+    def setPlot(self, plot):
+        self.plot = plot
 
 
 class Dialog(object):

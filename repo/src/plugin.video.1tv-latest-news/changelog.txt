@@ -1,3 +1,8 @@
+v2.3.1
+- Main menu: "Прямой эфир" plays the live channel (as on www.1tv.ru/live);
+  the DASH link is fetched from stream.1tv.ru when played (needs
+  InputStream Adaptive)
+
 v2.3.0
 - Rewrite all parsers for the 2026 Next.js version of www.1tv.ru: the pages no
   longer have data-playlist-url, section.archive, header#page-title or

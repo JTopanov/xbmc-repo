@@ -408,9 +408,52 @@ class PluginRunTest(WebTestCase):
         items = self.run_plugin('')
         self.assert_ok()
         self.assertEqual([i['listitem'].label for i in items],
-                         ['Новости', 'Шоу', 'Фильмы', 'Доккино', 'Сериалы', 'Спорт'])
-        self.assertTrue(all(i['isFolder'] for i in items))
+                         ['Прямой эфир', 'Новости', 'Шоу', 'Фильмы', 'Доккино', 'Сериалы', 'Спорт'])
+        live = items[0]
+        self.assertFalse(live['isFolder'])
+        self.assertEqual(live['listitem'].properties['IsPlayable'], 'true')
+        self.assertEqual(parse_qs(urlparse(live['url']).query), {'mode': ['live']})
+        self.assertTrue(all(i['isFolder'] for i in items[1:]))
+        # the live link is fetched only when played, so the menu needs no network
         self.assertEqual(self.web.requests, [])
+
+    def test_live_resolves_to_stream_api_dash(self):
+        items = self.run_plugin('?mode=live')
+        self.assertEqual(items, [])
+        self.assertEqual(xbmcplugin.ended, [])
+        self.assertEqual(len(xbmcplugin.resolved), 1)
+        succeeded, listitem = xbmcplugin.resolved[0]
+        self.assertTrue(succeeded)
+        self.assertEqual(listitem.path, json_fixture('stream_1tvch-v1_as_array.json')['mpd'][0])
+        self.assertEqual(listitem.properties['inputstream'], 'inputstream.adaptive')
+        self.assertEqual(listitem.properties['inputstream.adaptive.manifest_type'], 'mpd')
+        self.assertEqual(listitem.mime, 'application/dash+xml')
+        self.assertEqual(self.web.requests, [common.LIVE_PLAYLIST_URL])
+        self.assertEqual(xbmcgui.notifications, [])
+
+    def test_live_unavailable(self):
+        for answer in (HTTPError('u', 403, 'Forbidden', {}, None),
+                       b'{"country": "XX", "hls": [], "mpd": []}', b'', b'not json'):
+            with self.subTest(answer=answer):
+                self.setUp()
+                self.web.overrides[common.LIVE_PLAYLIST_URL] = answer
+                self.run_plugin('?mode=live')
+                self.assertEqual([r[0] for r in xbmcplugin.resolved], [False])
+                self.assertEqual(xbmcplugin.ended, [])
+                self.assertEqual(len(xbmcgui.notifications), 1)
+                self.assertIn('live stream is not available', xbmcgui.notifications[0][1])
+                self.assertFalse([m for level, m in xbmc.logged if 'Traceback' in m])
+
+    def test_live_unexpected_error_fails_the_play_request(self):
+        original = addon.get_live_mpd_url
+        addon.get_live_mpd_url = lambda: 1 / 0
+        try:
+            self.run_plugin('?mode=live')
+        finally:
+            addon.get_live_mpd_url = original
+        self.assertEqual([r[0] for r in xbmcplugin.resolved], [False])
+        self.assertEqual(xbmcplugin.ended, [])
+        self.assertIn('Unexpected error', xbmcgui.notifications[0][1])
 
     def test_news(self):
         items = self.folder('news')
@@ -550,7 +593,7 @@ class EntryPointTest(WebTestCase):
             runpy.run_path(os.path.join(ADDON_DIR, 'addon.py'), run_name='kodi_invoked')
         finally:
             sys.argv = argv
-        self.assertEqual(len(xbmcplugin.items), 6)
+        self.assertEqual(len(xbmcplugin.items), 7)
         self.assertEqual(xbmcplugin.ended, [True])
 
 

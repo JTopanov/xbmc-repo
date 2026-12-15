@@ -30,7 +30,7 @@ __author__ = "Dmitry Sandalov"
 __copyright__ = "Copyright 2014-2021, Dmitry Sandalov"
 __credits__ = []
 __license__ = "GNU GPL v2.0"
-__version__ = "2.3.0"
+__version__ = "2.3.1"
 __maintainer__ = "Dmitry Sandalov"
 __email__ = "dmitry@sandalov.org"
 __status__ = "Development"
@@ -47,6 +47,9 @@ RESOLUTIONS = {'hd': 0, 'sd': 1, 'ld': 2}
 QUALITY_NAMES = ('hd', 'sd', 'ld')
 RUSSIA_ONLY_MARK = 'GEOBLOCK_RU'
 RUSSIA_ONLY_LABEL = ' [только в России]'
+
+LIVE_TITLE = 'Прямой эфир'
+LIVE_PLOT = 'Первый канал в прямом эфире (как на https://www.1tv.ru/live)'
 
 ROOT_ITEMS = [
     {'name': 'news', 'title': 'Новости'},
@@ -109,14 +112,9 @@ def add_directory_items(dir_items, is_folder):
                 li_item.setLabel(title + RUSSIA_ONLY_LABEL)
             li_item.setProperty('IsPlayable', 'true')
         elif item.get('material_type') == 'stream_material':
-            # Needs 'InputStream Adaptive':
-            # Add-ons -> VideoPlayer InputStream -> InputStream Adaptive
             url_item = get_url_for_stream_item(item)
             li_item.setProperty('IsPlayable', 'true')
-            li_item.setMimeType('application/dash+xml')
-            li_item.setContentLookup(False)
-            li_item.setProperty('inputstream', 'inputstream.adaptive')
-            li_item.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+            set_dash_properties(li_item)
         else:
             if item.get('material_type') == 'external_material':
                 # played on another site (kino.1tv.ru, rutube.ru); 'sources' is only a trailer
@@ -133,6 +131,42 @@ def add_directory_items(dir_items, is_folder):
     if external:
         show_info('%d videos play only on an external site (kino.1tv.ru) and are not listed'
                   % external)
+
+
+def set_dash_properties(li_item):
+    """
+    Live DASH playback needs 'InputStream Adaptive':
+    Add-ons -> VideoPlayer InputStream -> InputStream Adaptive
+    """
+    li_item.setMimeType('application/dash+xml')
+    li_item.setContentLookup(False)
+    li_item.setProperty('inputstream', 'inputstream.adaptive')
+    li_item.setProperty('inputstream.adaptive.manifest_type', 'mpd')
+
+
+def add_root_menu():
+    """Live channel (resolved when played, so the stream link is fresh), then the sections."""
+    li_item = xbmcgui.ListItem(LIVE_TITLE)
+    li_item.setProperty('IsPlayable', 'true')
+    if hasattr(li_item, 'getVideoInfoTag'):  # Kodi 20+
+        li_item.getVideoInfoTag().setPlot(LIVE_PLOT)
+    else:  # Kodi 19
+        li_item.setInfo('video', {'title': LIVE_TITLE, 'plot': LIVE_PLOT})
+    xbmcplugin.addDirectoryItem(handle=addon_handle, url=build_url({'mode': 'live'}),
+                                listitem=li_item, isFolder=False)
+    add_directory_items(ROOT_ITEMS, is_folder=True)
+
+
+def play_live():
+    """Hand Kodi the live DASH manifest the site's /live player uses."""
+    link = get_live_mpd_url()
+    if not link:
+        show_error(ADDON_NAME, 'The live stream is not available now')
+        xbmcplugin.setResolvedUrl(addon_handle, False, xbmcgui.ListItem())
+        return
+    li_item = xbmcgui.ListItem(LIVE_TITLE, path=link)
+    set_dash_properties(li_item)
+    xbmcplugin.setResolvedUrl(addon_handle, True, li_item)
 
 
 def add_folders(entries):
@@ -295,9 +329,19 @@ def open_folder(foldername):
 def run():
     mode = args.get('mode', None)
     if mode is None:
-        add_directory_items(ROOT_ITEMS, is_folder=True)
+        add_root_menu()
+    elif mode[0] == 'live':
+        play_live()
     elif mode[0] == 'folder':
         open_folder(args['foldername'][0])
+
+
+def fail():
+    """Tell Kodi the request failed: a play request or a directory listing."""
+    if args.get('mode', [None])[0] == 'live':
+        xbmcplugin.setResolvedUrl(addon_handle, False, xbmcgui.ListItem())
+    else:
+        xbmcplugin.endOfDirectory(addon_handle, succeeded=False)
 
 
 def main(argv=None):
@@ -313,15 +357,15 @@ def main(argv=None):
     except HTTPError as err:
         hint = ' (the site may block your region)' if err.code in (403, 451) else ''
         show_error(ADDON_NAME, 'HTTP %s while loading %s%s' % (err.code, err.url, hint))
-        xbmcplugin.endOfDirectory(addon_handle, succeeded=False)
+        fail()
     except PageStructureError as err:
         show_error(ADDON_NAME, 'The 1tv.ru page layout has changed: %s' % err)
-        xbmcplugin.endOfDirectory(addon_handle, succeeded=False)
+        fail()
     except OSError as err:  # URLError, timeouts, no network
         show_error(ADDON_NAME, 'No connection: %s' % err)
-        xbmcplugin.endOfDirectory(addon_handle, succeeded=False)
+        fail()
     except Exception:  # keep the traceback in kodi.log instead of a silent failure
         log(traceback.format_exc(), xbmc.LOGERROR)
         show_error(ADDON_NAME, 'Unexpected error, see kodi.log')
-        xbmcplugin.endOfDirectory(addon_handle, succeeded=False)
+        fail()
 
