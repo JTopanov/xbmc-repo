@@ -1,4 +1,4 @@
-# plugin.video.1tv-latest-news: live test and fix report (2.2.0 → 2.3.1)
+# plugin.video.1tv-latest-news: live test and fix report (2.2.0 → 2.3.2)
 
 Date of all measurements: 2026-12-15. Laptop and Raspberry Pi (LibreELEC 12.0.2, Kodi 21)
 are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `22`,
@@ -33,7 +33,11 @@ are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `2
 2.3.1 (with the live item) was then copied over it: `CAddonMgr::FindAddons:
 plugin.video.1tv-latest-news v2.3.1 installed`, still enabled (`Addons33.db enabled = 1`,
 read read-only). Root menu and `?mode=live` were run on the Pi with `/usr/bin/python3` and the
-fake Kodi modules (no traceback); please press *Прямой эфир* once in Kodi to confirm.
+fake Kodi modules (no traceback). In Kodi, however, the menu still showed only the six
+sections: kodi.log had no run of the add-on after the update and Kodi had written no new
+`__pycache__`, so Kodi was showing its cached copy of the 2.3.0 main menu. 2.3.2 marks the
+main menu as not cacheable and logs `Main menu, version …` each time it is built, so the
+log shows which version Kodi ran.
 
 ## What was broken and why (task B)
 
@@ -117,35 +121,36 @@ Nothing was done to get around it.
   `setResolvedUrl` when played (so the link is fresh and the menu loads without network), DASH
   via InputStream Adaptive; a failed play request ends with `setResolvedUrl(False)` plus a
   notification instead of `endOfDirectory`.
-- Version 2.3.1, `changelog.txt`.
+- 2.3.2: main menu built with `endOfDirectory(cacheToDisc=False)` and logged; the empty
+  `fanart.jpg` and its `<fanart>` entry in addon.xml removed (your decision).
+- Version 2.3.2, `changelog.txt`.
 - `tests/`: 80 unittest tests (incl. live menu item, live resolve, live API 403 / no DASH /
   empty / invalid JSON, unexpected error during play) (parsers on laptop and Pi fixtures, `get_url_for_item`,
   `check_resolution`, live MPD, HTTP 403, page without the expected element, empty and
   invalid JSON, no connection). Run: `python -m unittest discover -s tests -v`.
 - Release zip built with `git archive` (tests excluded):
-  `C:\Temp\plugin.video.1tv-latest-news-2.2.0\plugin.video.1tv-latest-news-2.3.1.zip`.
+  `C:\Temp\plugin.video.1tv-latest-news-2.2.0\plugin.video.1tv-latest-news-2.3.2.zip`.
 
 Behaviour changes you may notice: Films, Doc and Sport now open a list of collections
 first (the site no longer has one "all films" playlist); shows with several collections
 open as folders.
 
-## For you to decide
+## Decisions
 
-1. **Region block.** About 6% of films and the full sport recordings play a "not available
-   in your region" clip in Bulgaria. They are labelled `[только в России]`. Options: keep the
-   label, or hide such items completely. Getting around it is not an option.
-2. `fanart.jpg` in the add-on (also in 2.2.0) is an empty 0-byte file. Kodi shows no fanart
-   for it; replacing or removing it is harmless but cosmetic, not done.
+1. **Region block** (decided: keep). About 6% of films and the full sport recordings play a
+   "not available in your region" clip in Bulgaria; they stay listed, labelled
+   `[только в России]`. Getting around it is not an option.
+2. **`fanart.jpg`** (decided: remove). It was an empty 0-byte file; removed in 2.3.2.
 3. Series that publish episodes only on kino.1tv.ru show the free episodes only.
 
 ## State of the Pi
 
-- Installed: `/storage/.kodi/addons/plugin.video.1tv-latest-news` = **2.3.1** (git commit of
-  this repo, without tests), **enabled** (you enabled it; the update kept it enabled).
+- Installed: `/storage/.kodi/addons/plugin.video.1tv-latest-news` = **2.3.2** (git commit of
+  this repo, without tests), **enabled** (you enabled it; the updates kept it enabled).
   Registered via `kodi-send --action="UpdateLocalAddons"`.
 - Before the add-on was first installed, it did not exist (no folder, no `addon_data`), so
   there was nothing to back up then.
-- Backup of the 2.3.0 you tested, taken before installing 2.3.1:
+- Backup of the 2.3.0 you tested, taken before installing 2.3.1 and 2.3.2:
   `/storage/plugin.video.1tv-latest-news.bak-20261215/`.
 - Nothing else was changed: no restart, no settings, no other add-ons. Temporary test files
   (in the add-on folder, and `/tmp/live_mpd_url` for the live check) were removed again.
