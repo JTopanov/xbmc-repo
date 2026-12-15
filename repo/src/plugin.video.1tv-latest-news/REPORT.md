@@ -1,4 +1,4 @@
-# plugin.video.1tv-latest-news: live test and fix report (2.2.0 → 2.3.0)
+# plugin.video.1tv-latest-news: live test and fix report (2.2.0 → 2.3.1)
 
 Date of all measurements: 2026-12-15. Laptop and Raspberry Pi (LibreELEC 12.0.2, Kodi 21)
 are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `22`,
@@ -14,15 +14,26 @@ are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `2
 | Doc | **works** | `/doc` 200; 11 topic collections; samples 206 from both |
 | Series | **works** (some episodes external) | `/movies/serialy-1` 200 + `api.1tv.ru/www/v1/collection/5839` 200 → 84 series; e.g. «Участок» 12 episodes, 206. Some series publish later episodes only on `kino.1tv.ru` (`external_material`, e.g. «Мосгаз» 2–8); these are skipped with a notification. One run on the Pi hit a 20 s read timeout; three reruns took 1.1–1.6 s |
 | Sport | **works, some videos blocked** | `/sport?all` 200; 6 video collections; figure skating etc. 206; full match recordings marked `GEOBLOCK_RU` (3 of 48 in "Записи трансляций") are redirected to the region placeholder |
+| Прямой эфир (new in 2.3.1) | **works** | Root-menu item, resolved when played: `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` (the source of `www.1tv.ru/live`, page 200) → `cdn2.1internet.tv/dash-live2/…/1tvdash.mpd` 200, no DRM, played via InputStream Adaptive. On the Pi with Kodi's Python: resolved in 0.2 s, no traceback |
 | Live/DVR items (`stream_material`) | **works (manifest + segments reachable)** | 2.2.0's `https://edge2.1internet.tv/dash-live11/…/1tvdash.mpd`: connection timeout (laptop) / `Failed to connect … port 443` (Pi). New: manifest from `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` → MPD 200, no DRM, init + media segment 206 from both |
 
-**In Kodi itself (task F): pending.** Kodi registered the add-on
-(`CAddonMgr::FindAddons: plugin.video.1tv-latest-news v2.3.0 installed`, no errors), but
-JSON-RPC at `http://kodi:8088/jsonrpc` answers **HTTP 401** (credentials needed), and Kodi
-registered the copied add-on as disabled (`Addons33.db installed.enabled = 0`, read read-only).
-Until then, the add-on was run on the Pi with `/usr/bin/python3` (3.11, same as Kodi 21)
-and fake Kodi modules: 74/74 unit tests pass, and a live walk of every section from the Pi's
-network returned items with no traceback (output above in the table).
+**In Kodi itself (task F): works.** JSON-RPC at `http://kodi:8088/jsonrpc` answers **HTTP 401**
+(credentials needed), so instead you enabled 2.3.0 in Kodi and opened all six sections
+(14:26–14:31): they worked as expected. kodi.log for that session:
+- 11 lines from the add-on: 3 info, 8 warnings, **no error, no traceback**. The warnings are
+  `Cannot build HLS link, using the file: //balancer-vod.1tv.ru/promorolik/2014/08/DOC-….mp4`
+  (old promo clips without a bitrate in the name; the direct mp4 answers 206 `video/mp4`).
+- Playback: live DASH (`cdn2.1internet.tv/dash-live2/…/1tvdash.mpd`, 14:26:11), then news,
+  show and series HLS `…urlset` links, each playing to `eof`. An InputStream Adaptive
+  `Timeout was reached(28)` on the live MPD at 14:26:52 was a background manifest refresh of
+  the live stream after you had switched to a news video (14:26:37); not an add-on error.
+- The 559 tracebacks in kodi.log all come from `plugin.video.youtube` and
+  `script.module.requests`/`urllib3`, none from this add-on.
+
+2.3.1 (with the live item) was then copied over it: `CAddonMgr::FindAddons:
+plugin.video.1tv-latest-news v2.3.1 installed`, still enabled (`Addons33.db enabled = 1`,
+read read-only). Root menu and `?mode=live` were run on the Pi with `/usr/bin/python3` and the
+fake Kodi modules (no traceback); please press *Прямой эфир* once in Kodi to confirm.
 
 ## What was broken and why (task B)
 
@@ -102,12 +113,17 @@ Nothing was done to get around it.
   quality by name; live MPD from the stream API; `[только в России]` on `GEOBLOCK_RU`
   items; info notifications for empty playlists and external-only videos; code in `main()`
   so tests can import it without running the plugin.
-- Version 2.3.0, `changelog.txt`.
-- `tests/`: 74 unittest tests (parsers on laptop and Pi fixtures, `get_url_for_item`,
+- 2.3.1: *Прямой эфир* first in the main menu. A playable item `?mode=live`, resolved with
+  `setResolvedUrl` when played (so the link is fresh and the menu loads without network), DASH
+  via InputStream Adaptive; a failed play request ends with `setResolvedUrl(False)` plus a
+  notification instead of `endOfDirectory`.
+- Version 2.3.1, `changelog.txt`.
+- `tests/`: 80 unittest tests (incl. live menu item, live resolve, live API 403 / no DASH /
+  empty / invalid JSON, unexpected error during play) (parsers on laptop and Pi fixtures, `get_url_for_item`,
   `check_resolution`, live MPD, HTTP 403, page without the expected element, empty and
   invalid JSON, no connection). Run: `python -m unittest discover -s tests -v`.
 - Release zip built with `git archive` (tests excluded):
-  `C:\Temp\plugin.video.1tv-latest-news-2.2.0\plugin.video.1tv-latest-news-2.3.0.zip`.
+  `C:\Temp\plugin.video.1tv-latest-news-2.2.0\plugin.video.1tv-latest-news-2.3.1.zip`.
 
 Behaviour changes you may notice: Films, Doc and Sport now open a list of collections
 first (the site no longer has one "all films" playlist); shows with several collections
@@ -118,23 +134,23 @@ open as folders.
 1. **Region block.** About 6% of films and the full sport recordings play a "not available
    in your region" clip in Bulgaria. They are labelled `[только в России]`. Options: keep the
    label, or hide such items completely. Getting around it is not an option.
-2. **Finish task F**: give me JSON-RPC credentials (and say whether I may enable the add-on
-   through `Addons.SetAddonEnabled`), or enable it yourself: *Settings → Add-ons → My
-   add-ons → Video add-ons → 1tv Channel → Enable*, then open each of Новости, Шоу, Фильмы,
-   Доккино, Сериалы, Спорт and one folder in each, and tell me, so I can read the log.
-3. `fanart.jpg` in the add-on (also in 2.2.0) is an empty 0-byte file. Kodi shows no fanart
+2. `fanart.jpg` in the add-on (also in 2.2.0) is an empty 0-byte file. Kodi shows no fanart
    for it; replacing or removing it is harmless but cosmetic, not done.
-4. Series that publish episodes only on kino.1tv.ru show the free episodes only.
+3. Series that publish episodes only on kino.1tv.ru show the free episodes only.
 
 ## State of the Pi
 
-- Installed: `/storage/.kodi/addons/plugin.video.1tv-latest-news` = 2.3.0 (git commit of this
-  repo, without tests). Registered by Kodi via `kodi-send --action="UpdateLocalAddons"`,
-  currently **disabled** in Kodi (Kodi's default for copied add-ons).
-- Backup: **none needed**. The add-on was not installed before (no folder in
-  `/storage/.kodi/addons/`, no `addon_data`), so no `/storage/plugin.video.1tv-latest-news.bak-*`
-  was created.
+- Installed: `/storage/.kodi/addons/plugin.video.1tv-latest-news` = **2.3.1** (git commit of
+  this repo, without tests), **enabled** (you enabled it; the update kept it enabled).
+  Registered via `kodi-send --action="UpdateLocalAddons"`.
+- Before the add-on was first installed, it did not exist (no folder, no `addon_data`), so
+  there was nothing to back up then.
+- Backup of the 2.3.0 you tested, taken before installing 2.3.1:
+  `/storage/plugin.video.1tv-latest-news.bak-20261215/`.
 - Nothing else was changed: no restart, no settings, no other add-ons. Temporary test files
-  copied into the add-on folder were removed again.
-- Restore the previous state (not installed):
+  (in the add-on folder, and `/tmp/live_mpd_url` for the live check) were removed again.
+- Go back to 2.3.0:
+  `ssh -i ~/.ssh/id_ed25519 root@kodi 'rm -rf /storage/.kodi/addons/plugin.video.1tv-latest-news && cp -a /storage/plugin.video.1tv-latest-news.bak-20261215 /storage/.kodi/addons/plugin.video.1tv-latest-news && kodi-send --action="UpdateLocalAddons"'`
+  (Kodi may need a restart to notice a lower version number.)
+- Remove the add-on completely (the state before this work):
   `ssh -i ~/.ssh/id_ed25519 root@kodi 'rm -rf /storage/.kodi/addons/plugin.video.1tv-latest-news && kodi-send --action="UpdateLocalAddons"'`
