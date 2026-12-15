@@ -1,3 +1,8 @@
+v2.3.2
+- Main menu is not cached by Kodi, so "Прямой эфир" and future menu changes
+  appear right after an update
+- Remove the empty fanart.jpg
+
 v2.3.1
 - Main menu: "Прямой эфир" plays the live channel (as on www.1tv.ru/live);
   the DASH link is fetched from stream.1tv.ru when played (needs

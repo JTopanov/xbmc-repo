@@ -30,7 +30,7 @@ __author__ = "Dmitry Sandalov"
 __copyright__ = "Copyright 2014-2021, Dmitry Sandalov"
 __credits__ = []
 __license__ = "GNU GPL v2.0"
-__version__ = "2.3.1"
+__version__ = "2.3.2"
 __maintainer__ = "Dmitry Sandalov"
 __email__ = "dmitry@sandalov.org"
 __status__ = "Development"
@@ -98,7 +98,7 @@ def is_russia_only(item):
     return any(RUSSIA_ONLY_MARK in (m.get('src') or '') for m in item.get('mbr') or [])
 
 
-def add_directory_items(dir_items, is_folder):
+def add_directory_items(dir_items, is_folder, cache=True):
     external = 0
     for item in dir_items:
         title = item.get('title') or ''
@@ -127,7 +127,7 @@ def add_directory_items(dir_items, is_folder):
             li_item.setArt({'icon': item['poster'], 'thumb': item['poster']})
         xbmcplugin.addDirectoryItem(handle=addon_handle, url=url_item,
                                     listitem=li_item, isFolder=is_folder)
-    xbmcplugin.endOfDirectory(addon_handle)
+    xbmcplugin.endOfDirectory(addon_handle, cacheToDisc=cache)
     if external:
         show_info('%d videos play only on an external site (kino.1tv.ru) and are not listed'
                   % external)
@@ -154,7 +154,9 @@ def add_root_menu():
         li_item.setInfo('video', {'title': LIVE_TITLE, 'plot': LIVE_PLOT})
     xbmcplugin.addDirectoryItem(handle=addon_handle, url=build_url({'mode': 'live'}),
                                 listitem=li_item, isFolder=False)
-    add_directory_items(ROOT_ITEMS, is_folder=True)
+    # not cached, so an updated add-on shows its new menu at once
+    add_directory_items(ROOT_ITEMS, is_folder=True, cache=False)
+    log('Main menu, version %s' % __version__)
 
 
 def play_live():

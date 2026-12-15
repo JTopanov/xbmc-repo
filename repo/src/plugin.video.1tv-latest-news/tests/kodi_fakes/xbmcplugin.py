@@ -3,6 +3,7 @@ items = []
 ended = []
 content = []
 resolved = []
+cached = []
 
 
 def addDirectoryItem(handle, url, listitem, isFolder=False, totalItems=0):
@@ -12,6 +13,7 @@ def addDirectoryItem(handle, url, listitem, isFolder=False, totalItems=0):
 
 def endOfDirectory(handle, succeeded=True, updateListing=False, cacheToDisc=True):
     ended.append(succeeded)
+    cached.append(cacheToDisc)
 
 
 def setResolvedUrl(handle, succeeded, listitem):
@@ -27,3 +29,4 @@ def reset():
     del ended[:]
     del content[:]
     del resolved[:]
+    del cached[:]

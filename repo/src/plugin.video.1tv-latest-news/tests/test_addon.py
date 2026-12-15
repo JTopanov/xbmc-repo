@@ -414,6 +414,9 @@ class PluginRunTest(WebTestCase):
         self.assertEqual(live['listitem'].properties['IsPlayable'], 'true')
         self.assertEqual(parse_qs(urlparse(live['url']).query), {'mode': ['live']})
         self.assertTrue(all(i['isFolder'] for i in items[1:]))
+        self.assertEqual(xbmcplugin.cached, [False])  # Kodi must not keep an old menu
+        self.assertIn((xbmc.LOGINFO, '[plugin.video.1tv-latest-news] Main menu, version %s'
+                       % addon.__version__), xbmc.logged)
         # the live link is fetched only when played, so the menu needs no network
         self.assertEqual(self.web.requests, [])
 
