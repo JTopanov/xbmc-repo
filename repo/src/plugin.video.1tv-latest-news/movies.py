@@ -1,9 +1,8 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-import json
 from html.parser import HTMLParser
-from urllib.request import urlopen
+from common import absolute, load_json, require_link
 
 
 class MoviesItemsParser(HTMLParser):
@@ -11,15 +10,12 @@ class MoviesItemsParser(HTMLParser):
         HTMLParser.__init__(self)
         self.json_link = None
 
-    def error(self, message):
-        xbmc.log("NewsItemsParser error")
 
     def handle_starttag(self, tag, attrs):
         if tag == 'div':
             for name, value in attrs:
                 if name == 'data-playlist-url':
-                    self.json_link = 'https://www.1tv.ru' + value
+                    self.json_link = absolute(value)
 
     def get_movies_items(self):
-        json_data = urlopen(self.json_link).read()
-        return json.loads(json_data)
+        return load_json(require_link(self.json_link, 'movies'))

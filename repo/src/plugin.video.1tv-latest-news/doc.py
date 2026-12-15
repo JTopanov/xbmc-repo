@@ -1,14 +1,11 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-import json
 from html.parser import HTMLParser
-from urllib.request import urlopen
+from common import absolute, load_json, require_link
 
 
 class DocDirectoryParser(HTMLParser):
-    def error(self, message):
-        xbmc.log("DocDirectoryParser error")
 
     def __init__(self):
         HTMLParser.__init__(self)
@@ -38,7 +35,8 @@ class DocDirectoryParser(HTMLParser):
                 self.process_links = False
 
     def get_doc_directory(self):
-        del self.links_cache[-1]  # del all-video element
+        if self.links_cache:
+            del self.links_cache[-1]  # del all-video element
         return self.links_cache
 
 
@@ -47,8 +45,6 @@ class DocItemsParser(HTMLParser):
         HTMLParser.__init__(self)
         self.json_link = None
 
-    def error(self, message):
-        xbmc.log("DocItemsParser error")
 
     def handle_starttag(self, tag, attrs):
         if tag == 'a':
@@ -59,5 +55,4 @@ class DocItemsParser(HTMLParser):
                                      collection_id + '&sort=none'
 
     def get_doc_items(self):
-        json_data = urlopen(self.json_link).read()
-        return json.loads(json_data)
+        return load_json(require_link(self.json_link, 'doc'))

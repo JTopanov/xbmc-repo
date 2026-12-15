@@ -1,10 +1,9 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-import json
 import re
 from html.parser import HTMLParser
-from urllib.request import urlopen
+from common import absolute, load_json, require_link
 
 
 class SportDirectoryParser(HTMLParser):
@@ -14,8 +13,6 @@ class SportDirectoryParser(HTMLParser):
         self.process_data = False
         self.links_cache = []
 
-    def error(self, message):
-        xbmc.log("SportDirectoryParser error")
 
     def handle_starttag(self, tag, attrs):
         if tag == 'header':
@@ -49,15 +46,12 @@ class SportItemsParser(HTMLParser):
         HTMLParser.__init__(self)
         self.json_link = None
 
-    def error(self, message):
-        xbmc.log("SportItemsParser error")
 
     def handle_starttag(self, tag, attrs):
         if tag == 'div':
             for name, value in attrs:
                 if 'data-playlist-url' in name:
-                    self.json_link = 'https://www.1tv.ru' + value
+                    self.json_link = absolute(value)
 
     def get_sport_items(self):
-        json_data = urlopen(self.json_link).read()
-        return json.loads(json_data)
+        return load_json(require_link(self.json_link, 'sport'))

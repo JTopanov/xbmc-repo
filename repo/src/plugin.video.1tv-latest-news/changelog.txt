@@ -1,3 +1,9 @@
+v2.2.0
+- Kodi 20/21 compatibility: settings read via xbmcaddon, no removed dialog arguments
+- Browser-like User-Agent for all requests
+- Clear error messages (HTTP errors, region blocks, changed page layout) instead of silent failures
+- Remove parser error() overrides that crashed on Python 3.10+
+
 v2.1.0
 - Fix #20 Add movies section
 
