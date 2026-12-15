@@ -1,58 +1,33 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
+"""Shows: the alphabetical list of https://www.1tv.ru/shows/all and the show pages."""
 
-from html.parser import HTMLParser
-from common import absolute, load_json, require_link
+import re
 
+from common import CollectionPageParser, NextPageParser, PageStructureError, text
 
-class ShowDirectoryParser(HTMLParser):
-    def __init__(self):
-        HTMLParser.__init__(self)
-        self.process_links = False
-        self.process_data = False
-        self.links_cache = []
+SHOW_HREF = re.compile(r'^/shows/[^/?#]+$')
 
 
-    def handle_starttag(self, tag, attrs):
-        if tag == 'section':
-            for name, value in attrs:
-                if name == 'class' and value == 'archive':
-                    self.process_links = True
-
-        if tag == 'a' and self.process_links:
-            for name, value in attrs:
-                if name == 'href' and '/shows/' in value \
-                        and '/' not in value.split('/shows/')[1]\
-                        and 'abrakadabra' not in value.split('/shows/')[1]:
-                    self.links_cache.append({'href': value})
-                    self.process_data = True
-                else:
-                    self.process_data = False
-
-    def handle_data(self, data):
-        if self.process_links and self.process_data and self.lasttag == 'a':
-            self.links_cache[-1]['name'] = data
-
-    def handle_endtag(self, tag):
-        if self.process_links:
-            if tag == 'section':
-                self.process_links = False
+class ShowDirectoryParser(NextPageParser):
+    """The list is embedded as {"id": 48, "title": "Поле чудес", "href": "/shows/pole-chudes"}."""
 
     def get_shows_directory(self):
-        return self.links_cache
+        self.require_page_data('shows')
+        shows = []
+        seen = set()
+        for obj in self.objects():
+            href = obj.get('href')
+            title = text(obj.get('title'))
+            if not isinstance(href, str) or not title or href in seen:
+                continue
+            if SHOW_HREF.match(href) and 'abrakadabra' not in href:
+                seen.add(href)
+                shows.append({'href': href, 'name': title})
+        if not shows:
+            raise PageStructureError('No shows found')
+        return shows
 
 
-class ShowItemsParser(HTMLParser):
-    def __init__(self):
-        HTMLParser.__init__(self)
-        self.json_link = None
-
-
-    def handle_starttag(self, tag, attrs):
-        if tag == 'div':
-            for name, value in attrs:
-                if 'data-playlist-url' in name:
-                    self.json_link = absolute(value)
-
-    def get_show_items(self):
-        return load_json(require_link(self.json_link, 'shows'))
+class ShowItemsParser(CollectionPageParser):
+    """A show page: its video collections (Выпуски, Фрагменты, ...)."""

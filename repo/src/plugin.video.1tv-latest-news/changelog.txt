@@ -1,3 +1,19 @@
+v2.3.0
+- Rewrite all parsers for the 2026 Next.js version of www.1tv.ru: the pages no
+  longer have data-playlist-url, section.archive, header#page-title or
+  secondary_submenu_wrapper; their data is read from the embedded RSC rows
+- News: latest release via video_materials.json?news_id=
+- Shows: full alphabetical list; a show with several collections (Выпуски,
+  Фрагменты, ...) opens as folders, a single collection opens directly
+- Films, Doc, Sport: the video collections shown on the section pages
+- Series: full list of free series (84) via api.1tv.ru collection API
+- Live/DVR items: DASH manifest from stream.1tv.ru (edge2.1internet.tv is gone)
+- Quality setting picks by name: SD no longer plays LD when a video lacks HD
+- Mark videos that 1tv.ru only plays in Russia ("[только в России]")
+- Tell the user when videos are skipped because they play on kino.1tv.ru
+- Folders saved by older versions (/shows/..., /doc/..., /sport/...) still open
+- Unit tests with fixtures from the live site (tests/)
+
 v2.2.0
 - Kodi 20/21 compatibility: settings read via xbmcaddon, no removed dialog arguments
 - Browser-like User-Agent for all requests

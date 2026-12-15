@@ -1,55 +1,59 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
+"""Series: the series of https://www.1tv.ru/movies/serialy-1 and the series pages."""
 
-from html.parser import HTMLParser
-from common import absolute, load_json, require_link
+from urllib.parse import urlencode
+
+from common import (API_URL, CollectionPageParser, PageStructureError,
+                    load_json, site_path, text)
+
+PER_PAGE = 100
+MAX_PAGES = 10
 
 
-class SeriesDirectoryParser(HTMLParser):
-    def __init__(self):
-        HTMLParser.__init__(self)
-        self.process_links = False
-        self.links_cache = []
+def collection_api_url(collection_id, page):
+    return '%s/www/v1/collection/%d?%s' % (API_URL, collection_id, urlencode(
+        {'types': 'switching', 'page': page, 'per_page': PER_PAGE}))
 
 
-    def handle_starttag(self, tag, attrs):
-        if tag == 'div':
-            for name, value in attrs:
-                if name == 'class' and 'secondary_submenu_wrapper' in value:
-                    self.process_links = True
+def _entries(items):
+    entries = []
+    for item in items:
+        href = item.get('href') if isinstance(item, dict) else None
+        title = text(item.get('title')) if isinstance(item, dict) else ''
+        if isinstance(href, str) and title and site_path(href).startswith('/movies/'):
+            entries.append({'href': site_path(href), 'name': title})
+    return entries
 
-        if tag == 'a' and self.process_links:
-            for name, value in attrs:
-                if name == 'href' and '/movies/' in value:
-                    self.links_cache.append({'href': value})
 
-        if tag == 'button':
-            for name, value in attrs:
-                if name == 'class' and value == 'sub-menu-toggle':
-                    self.process_links = False
+class SeriesDirectoryParser(CollectionPageParser):
+    """
+    The page embeds a collection of "switching" items (links to series pages).
+    Only its first page is embedded, so the full list comes from the site's API:
+    https://api.1tv.ru/www/v1/collection/<id>?types=switching&page=N&per_page=100
+    """
 
-    def handle_data(self, data):
-        if self.process_links and self.lasttag == 'a':
-            self.links_cache[-1]['name'] = data
-
-    def handle_endtag(self, tag):
-        pass
+    def get_series_collection(self):
+        self.require_page_data('series')
+        collections = self.get_collections(item_types=('switching',))
+        if not collections:
+            raise PageStructureError('No series collection found')
+        return collections[0]
 
     def get_series_directory(self):
-        return self.links_cache
+        collection = self.get_series_collection()
+        series = []
+        for page in range(1, MAX_PAGES + 1):
+            answer = load_json(collection_api_url(collection['id'], page))
+            data = answer.get('data') if isinstance(answer, dict) else None
+            if not isinstance(data, list):
+                break
+            series.extend(_entries(data))
+            meta = answer.get('meta') or {}
+            if page >= int(meta.get('total_pages') or 1):
+                break
+        return series or _entries(collection['items'])
 
 
-class SeriesItemsParser(HTMLParser):
-    def __init__(self):
-        HTMLParser.__init__(self)
-        self.json_link = None
-
-
-    def handle_starttag(self, tag, attrs):
-        if tag == 'div':
-            for name, value in attrs:
-                if 'data-playlist-url' in name:
-                    self.json_link = absolute(value)
-
-    def get_series_items(self):
-        return load_json(require_link(self.json_link, 'series'))
+class SeriesItemsParser(CollectionPageParser):
+    """A series page such as /movies/esenin: its episodes collection."""
