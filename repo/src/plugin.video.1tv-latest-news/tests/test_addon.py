@@ -28,7 +28,7 @@ import xbmcaddon  # noqa: E402
 import xbmcgui  # noqa: E402
 import xbmcplugin  # noqa: E402
 
-import addon  # noqa: E402
+import plugin as addon  # noqa: E402  (addon.py only calls plugin.main())
 import common  # noqa: E402
 from common import CollectionPageParser, NextPageParser, PageStructureError  # noqa: E402
 from doc import DocDirectoryParser, DocItemsParser  # noqa: E402
@@ -539,6 +539,19 @@ class PluginRunTest(WebTestCase):
         self.assertEqual(self.folder('/shows/empty'), [])
         self.assertEqual(xbmcplugin.ended, [True])
         self.assertIn('No videos', xbmcgui.notifications[0][1])
+
+
+class EntryPointTest(WebTestCase):
+    def test_addon_py_runs_whatever_name_kodi_gives_it(self):
+        import runpy
+        argv = sys.argv
+        sys.argv = ['plugin://plugin.video.1tv-latest-news/', '5', '']
+        try:
+            runpy.run_path(os.path.join(ADDON_DIR, 'addon.py'), run_name='kodi_invoked')
+        finally:
+            sys.argv = argv
+        self.assertEqual(len(xbmcplugin.items), 6)
+        self.assertEqual(xbmcplugin.ended, [True])
 
 
 class PluginRunPiFixturesTest(PluginRunTest):

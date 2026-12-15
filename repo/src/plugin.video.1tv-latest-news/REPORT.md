@@ -1,0 +1,140 @@
+# plugin.video.1tv-latest-news: live test and fix report (2.2.0 → 2.3.0)
+
+Date of all measurements: 2026-12-15. Laptop and Raspberry Pi (LibreELEC 12.0.2, Kodi 21)
+are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `22`,
+`stream.1tv.ru` playlist → `"country":"BG"`.
+
+## Summary per section
+
+| Section | Status | Evidence |
+|---|---|---|
+| News | **works** | `/news/issue` 200 (both); latest release → `video_materials.json?news_id=561645` → 9 items; HLS `…_,3800,.mp4.urlset/master.m3u8` → 206 `application/vnd.apple.mpegurl` from laptop and Pi |
+| Shows | **works** | `/shows?all` → 301 → `/shows/all` 200; 200 shows listed; show pages open their collections (e.g. Поле чудес: Выпуски, Фрагменты); sample episodes 206 from both |
+| Films | **works, some videos blocked** | `/movies/vse-filmy` 200; 3 collections; normal films 206. Films whose file name contains `GEOBLOCK_RU` (3 of 42 in "Фильмы в один клик", e.g. «Паркет») are redirected to a "not available in your region" clip (see below) |
+| Doc | **works** | `/doc` 200; 11 topic collections; samples 206 from both |
+| Series | **works** (some episodes external) | `/movies/serialy-1` 200 + `api.1tv.ru/www/v1/collection/5839` 200 → 84 series; e.g. «Участок» 12 episodes, 206. Some series publish later episodes only on `kino.1tv.ru` (`external_material`, e.g. «Мосгаз» 2–8); these are skipped with a notification. One run on the Pi hit a 20 s read timeout; three reruns took 1.1–1.6 s |
+| Sport | **works, some videos blocked** | `/sport?all` 200; 6 video collections; figure skating etc. 206; full match recordings marked `GEOBLOCK_RU` (3 of 48 in "Записи трансляций") are redirected to the region placeholder |
+| Live/DVR items (`stream_material`) | **works (manifest + segments reachable)** | 2.2.0's `https://edge2.1internet.tv/dash-live11/…/1tvdash.mpd`: connection timeout (laptop) / `Failed to connect … port 443` (Pi). New: manifest from `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` → MPD 200, no DRM, init + media segment 206 from both |
+
+**In Kodi itself (task F): pending.** Kodi registered the add-on
+(`CAddonMgr::FindAddons: plugin.video.1tv-latest-news v2.3.0 installed`, no errors), but
+JSON-RPC at `http://kodi:8088/jsonrpc` answers **HTTP 401** (credentials needed), and Kodi
+registered the copied add-on as disabled (`Addons33.db installed.enabled = 0`, read read-only).
+Until then, the add-on was run on the Pi with `/usr/bin/python3` (3.11, same as Kodi 21)
+and fake Kodi modules: 74/74 unit tests pass, and a live walk of every section from the Pi's
+network returned items with no traceback (output above in the table).
+
+## What was broken and why (task B)
+
+1tv.ru is now a Next.js application. All page data is embedded as React Server Component
+rows in `<script>self.__next_f.push([1,"…"])</script>`. None of the markers 2.2.0 used exist
+on any of the five pages (laptop and Pi, checked in `tests/test_addon.py::OldAssumptionsTest`):
+
+| Assumption in 2.2.0 | news/issue | shows?all | doc | sport?all | movies/vse-filmy |
+|---|---|---|---|---|---|
+| `div[data-playlist-url]` | gone | – | – | gone | gone |
+| `section.archive` → `/shows/<slug>` | – | gone | – | – | – |
+| `header#page-title` → `/doc/…`, `/sport/…` | – | – | gone | gone | – |
+| `div.secondary_submenu_wrapper` | – | – | – | – | gone |
+| `a[href*="collection_id="]` | – | – | gone | – | – |
+
+Result of the unchanged 2.2.0 parsers on the fixtures: news and movies raise
+"layout has changed"; shows, doc, sport and series silently show **empty folders**.
+
+Where the data is now:
+- Collections: RSC objects `{"title": "Выпуски", "collection": 879, "data": {"data": [{"type": "video", "href": …}]}}`
+  (topic pages: `{"collectionId": 209, "items": […]}`).
+- Playlists: the site's own player (`static.1tv.ru/eump/initializers/public_vod.js`) still loads
+  `https://www.1tv.ru/video_materials.json?collection_id=<id>` / `?news_id=<id>`: same JSON
+  as before (`title`, `material_type`, `mbr[{name,src}]`, `poster`, `stream_begin_at`).
+- Shows list: RSC objects `{"id": 48, "title": "Поле чудес", "href": "/shows/pole-chudes"}`.
+- News: `{"release": …, "fragments": [{"id": 561645, …}]}`.
+- Series list: collection 5839 of `switching` items; only 12 are embedded, all 84 come from
+  `https://api.1tv.ru/www/v1/collection/5839?types=switching&page=1&per_page=100`.
+- Live: `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` → `{"mpd": [...], "hls": [...]}`.
+  The HLS links there need a player session (`403 Error parse session or old session`); the
+  DASH links work without one.
+
+## JSON and URL checks (task C)
+
+- Fields used by addon.py are all present. `mbr[].src` looks like
+  `//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/<uuid>_HD-news-…_3800.mp4`.
+- `get_url_for_item()` turns that into `https://…_,3800,.mp4.urlset/master.m3u8`: correct
+  (206, valid `#EXTM3U`, also for every item in the JSON fixtures, see tests).
+- Bug fixed: `check_resolution()` chose by index. 11 of 42 films have only `sd, ld`;
+  with the setting SD it played LD. It now chooses by `mbr[].name`.
+- Bug fixed: `stream_material` used the dead `edge2` host, and `?e=<stream_begin_at>` does
+  not seek (the server returns the same MPD for any `e`). Such items now play the live
+  channel with its DVR window, starting at the live edge.
+- New item type `external_material` (episode hosted on `kino.1tv.ru`; `sources` is only a
+  trailer): skipped, the user gets a notification with the count.
+
+## Media checks (task D): 1 KB ranged GET, same result from laptop and Pi
+
+```
+news     В центре внимания энергетика и инновации      206 application/vnd.apple.mpegurl
+shows    Дочь Зои Федоровой скрывала имя убийцы матери 206 application/vnd.apple.mpegurl
+movies   Аниматор. Художественный фильм                206 application/vnd.apple.mpegurl
+movies   Паркет … [только в России]                    206 after 2 redirects => REGION PLACEHOLDER
+doc      «Любимые куклы взрослых»                      206 application/vnd.apple.mpegurl
+series   Участок. 1 серия / 2 серия                    206 application/vnd.apple.mpegurl
+sport    Пары. Произвольная программа. Омск            206 application/vnd.apple.mpegurl
+sport    Россия — Казахстан … [только в России]        206 after 2 redirects => REGION PLACEHOLDER
+live     stream API MPD (1tv-live-gcore.servicecdn.ru) 206
+live     2.2.0 edge2.1internet.tv/dash-live11          no connection (timeout / port 443 refused)
+```
+
+How the region block looks (Pi, `…20261213_Hokkey2_GEOBLOCK_RU__950.mp4`):
+`301 Location: …/2022/04/26/92e9440e-…_1920_1080region_950.mp4` → `302` → `206`.
+No 403/451: the CDN substitutes a short "not available in your region" clip, and the
+playlist's own `sources` already point at that clip. Pages and JSON are never blocked.
+Nothing was done to get around it.
+
+## What changed (commits in this repo)
+
+- `common.py`: `NextPageParser` (reads RSC rows with `html.parser` + `json`),
+  `CollectionPageParser` (video collections of a page, in page order; `own` marks
+  collections under the page's path), playlist URL helpers.
+- `news.py`, `shows.py`, `doc.py`, `sport.py`, `movies.py`, `series.py`: rewritten on top
+  of these; standard library only.
+- `addon.py` → `plugin.py` (addon.py is now only the entry point that calls `main()`): new routing (`collection:<id>` folders; any `/…` page, so folders saved by
+  older versions still open); single collection opens directly, several become folders;
+  quality by name; live MPD from the stream API; `[только в России]` on `GEOBLOCK_RU`
+  items; info notifications for empty playlists and external-only videos; code in `main()`
+  so tests can import it without running the plugin.
+- Version 2.3.0, `changelog.txt`.
+- `tests/`: 74 unittest tests (parsers on laptop and Pi fixtures, `get_url_for_item`,
+  `check_resolution`, live MPD, HTTP 403, page without the expected element, empty and
+  invalid JSON, no connection). Run: `python -m unittest discover -s tests -v`.
+- Release zip built with `git archive` (tests excluded):
+  `C:\Temp\plugin.video.1tv-latest-news-2.2.0\plugin.video.1tv-latest-news-2.3.0.zip`.
+
+Behaviour changes you may notice: Films, Doc and Sport now open a list of collections
+first (the site no longer has one "all films" playlist); shows with several collections
+open as folders.
+
+## For you to decide
+
+1. **Region block.** About 6% of films and the full sport recordings play a "not available
+   in your region" clip in Bulgaria. They are labelled `[только в России]`. Options: keep the
+   label, or hide such items completely. Getting around it is not an option.
+2. **Finish task F**: give me JSON-RPC credentials (and say whether I may enable the add-on
+   through `Addons.SetAddonEnabled`), or enable it yourself: *Settings → Add-ons → My
+   add-ons → Video add-ons → 1tv Channel → Enable*, then open each of Новости, Шоу, Фильмы,
+   Доккино, Сериалы, Спорт and one folder in each, and tell me, so I can read the log.
+3. `fanart.jpg` in the add-on (also in 2.2.0) is an empty 0-byte file. Kodi shows no fanart
+   for it; replacing or removing it is harmless but cosmetic, not done.
+4. Series that publish episodes only on kino.1tv.ru show the free episodes only.
+
+## State of the Pi
+
+- Installed: `/storage/.kodi/addons/plugin.video.1tv-latest-news` = 2.3.0 (git commit of this
+  repo, without tests). Registered by Kodi via `kodi-send --action="UpdateLocalAddons"`,
+  currently **disabled** in Kodi (Kodi's default for copied add-ons).
+- Backup: **none needed**. The add-on was not installed before (no folder in
+  `/storage/.kodi/addons/`, no `addon_data`), so no `/storage/plugin.video.1tv-latest-news.bak-*`
+  was created.
+- Nothing else was changed: no restart, no settings, no other add-ons. Temporary test files
+  copied into the add-on folder were removed again.
+- Restore the previous state (not installed):
+  `ssh -i ~/.ssh/id_ed25519 root@kodi 'rm -rf /storage/.kodi/addons/plugin.video.1tv-latest-news && kodi-send --action="UpdateLocalAddons"'`
