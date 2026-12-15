@@ -162,12 +162,12 @@ open as folders.
   Registered via `kodi-send --action="UpdateLocalAddons"`.
 - Before the add-on was first installed, it did not exist (no folder, no `addon_data`), so
   there was nothing to back up then.
-- Backup of the 2.3.0 you tested, taken before installing 2.3.1 and 2.3.2:
-  `/storage/plugin.video.1tv-latest-news.bak-20261215/`.
+- The backup of 2.3.0 (`/storage/plugin.video.1tv-latest-news.bak-20261215/`) was deleted
+  at your request; there is no backup on the Pi now.
 - Nothing else was changed: no restart, no settings, no other add-ons. Temporary test files
   (in the add-on folder, and `/tmp/live_mpd_url` for the live check) were removed again.
-- Go back to 2.3.0:
-  `ssh -i ~/.ssh/id_ed25519 root@kodi 'rm -rf /storage/.kodi/addons/plugin.video.1tv-latest-news && cp -a /storage/plugin.video.1tv-latest-news.bak-20261215 /storage/.kodi/addons/plugin.video.1tv-latest-news && kodi-send --action="UpdateLocalAddons"'`
-  (Kodi may need a restart to notice a lower version number.)
+- Go back to an older version: install its zip from this repo's history (*Add-ons → Install
+  from zip file*), e.g. `git archive --format=zip --prefix=plugin.video.1tv-latest-news/ a4cd6c5`
+  for 2.3.0.
 - Remove the add-on completely (the state before this work):
   `ssh -i ~/.ssh/id_ed25519 root@kodi 'rm -rf /storage/.kodi/addons/plugin.video.1tv-latest-news && kodi-send --action="UpdateLocalAddons"'`
