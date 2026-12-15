@@ -1,0 +1,571 @@
+[
+ {
+  "id": 755807,
+  "type": 12,
+  "uid": 249516,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2024/05/11/868176/big/868176_big_b71ff933f9.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2024/05/11/868176/little/868176_little_b71ff933f9.jpg",
+  "title": "Паркет. Художественный фильм",
+  "duration": 4737,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/aohcvx"
+  },
+  "link": "/shows/zakrytyy-pokaz/vypuski/parket-hudozhestvennyy-film",
+  "date_expiration": "2028-10-21T23:55:00.000+03:00",
+  "available_to_subscribers": false,
+  "date_air": "2024-05-11",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "project_link": "/shows/zakrytyy-pokaz",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkjw&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkkb&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": "Закрытый показ"
+ },
+ {
+  "id": 571209,
+  "type": 12,
+  "uid": 169572,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2020/07/01/607582/big/607582_big_c56cf663c7.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2020/07/01/607582/little/607582_little_c56cf663c7.jpg",
+  "title": "Белые ночи почтальона Алексея Тряпицына. Художественный фильм",
+  "duration": 5468,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/jidsv"
+  },
+  "link": "/movies/vse-filmy/hudozhestvennyy-film-belye-nochi-pochtalona-alekseya-tryapicyna",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2024-03-23",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": 299906,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/06/30/d81bfb68-181f-4533-8930-fcfe708d1673_45d96e79-40c8-4321-b4b3-c936346c5ae1_HD-news-2022_08_14-09_37_526_56809879872803_cut_3800_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/06/30/d81bfb68-181f-4533-8930-fcfe708d1673_45d96e79-40c8-4321-b4b3-c936346c5ae1_HD-news-2022_08_14-09_37_526_56809879872803_cut_3800_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/06/30/d81bfb68-181f-4533-8930-fcfe708d1673_45d96e79-40c8-4321-b4b3-c936346c5ae1_HD-news-2022_08_14-09_37_526_56809879872803_cut_3800_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 669331,
+  "type": 12,
+  "uid": 213159,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2024/05/08/867323/big/867323_big_6795217aa8.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2024/05/08/867323/little/867323_little_6795217aa8.jpg",
+  "title": "Аниматор. Художественный фильм",
+  "duration": 5513,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/icvdy"
+  },
+  "link": "/movies/vse-filmy/animator-hudozhestvennyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2024-05-10",
+  "dvr_begin_at": 1670617349,
+  "vertical_format": false,
+  "vcid": 271487,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2022/12/10/aabbcf3e-f44c-4d2d-8f25-6f952b0fd624_HD-news-2022_12_10-01_16_54_6389445_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2022/12/10/aabbcf3e-f44c-4d2d-8f25-6f952b0fd624_HD-news-2022_12_10-01_16_54_6389445_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2022/12/10/aabbcf3e-f44c-4d2d-8f25-6f952b0fd624_HD-news-2022_12_10-01_16_54_6389445_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqioz&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipa&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cqipt&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipm&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipn&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipp&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipr&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqips&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 1991.74,
+    "to": 1991.74,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 3167.62,
+    "to": 3167.62,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 4167.66,
+    "to": 4167.66,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 5038.69,
+    "to": 5038.69,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/12/10/aabbcf3e-f44c-4d2d-8f25-6f952b0fd624_HD-news-2022_12_10-01_16_54_6389445_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/12/10/aabbcf3e-f44c-4d2d-8f25-6f952b0fd624_HD-news-2022_12_10-01_16_54_6389445_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 808451,
+  "type": 12,
+  "uid": 269568,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2025/04/17/952691/big/952691_big_3ab9f9cdef.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2025/04/17/952691/little/952691_little_3ab9f9cdef.jpg",
+  "title": "Требуется няня. Художественный фильм",
+  "duration": 6486,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/pfubpr"
+  },
+  "link": "/movies/vse-filmy/trebuetsya-nyanya-hudozhestvennyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2025-04-17",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 18,
+  "mbr": [
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2025/04/17/d7762e82-8dd0-40d8-a4b7-a29c56403cd9_21TN0001SA_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2025/04/17/d7762e82-8dd0-40d8-a4b7-a29c56403cd9_21TN0001SA_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqioz&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipa&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cqipt&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipm&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipn&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipp&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipr&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqips&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2025/04/17/d7762e82-8dd0-40d8-a4b7-a29c56403cd9_21TN0001SA_,350,950,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2025/04/17/d7762e82-8dd0-40d8-a4b7-a29c56403cd9_21TN0001SA_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 805108,
+  "type": 12,
+  "uid": 268285,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2025/04/02/949097/big/949097_big_b0ed5943b3.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2025/04/02/949097/little/949097_little_b0ed5943b3.jpg",
+  "title": "Антикиллер 2: Антитеррор. Художественный фильм",
+  "duration": 7389,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/pzqums"
+  },
+  "link": "/movies/vse-filmy/antikiller-2-antiterror-hudozhestvennyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2025-03-27",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 18,
+  "mbr": [
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2025/03/27/01639853-7fe9-4519-ad1f-3e9ff0456c8a_Antikiller2_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2025/03/27/01639853-7fe9-4519-ad1f-3e9ff0456c8a_Antikiller2_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqioz&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipa&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cqipt&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipm&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipn&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipp&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqipr&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqips&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2025/03/27/01639853-7fe9-4519-ad1f-3e9ff0456c8a_Antikiller2_,350,950,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2025/03/27/01639853-7fe9-4519-ad1f-3e9ff0456c8a_Antikiller2_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 755807,
+  "type": 12,
+  "uid": 249516,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2024/05/11/868176/big/868176_big_b71ff933f9.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2024/05/11/868176/little/868176_little_b71ff933f9.jpg",
+  "title": "Паркет. Художественный фильм",
+  "duration": 4737,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/aohcvx"
+  },
+  "link": "/shows/zakrytyy-pokaz/vypuski/parket-hudozhestvennyy-film",
+  "date_expiration": "2028-10-21T23:55:00.000+03:00",
+  "available_to_subscribers": false,
+  "date_air": "2024-05-11",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "project_link": "/shows/zakrytyy-pokaz",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2024/05/08/55a9eafb-a6e4-4cca-8de6-d382f802b4fa_HD-news-2024_05_12-01_06_04_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkjw&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkkb&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": "Закрытый показ"
+ }
+]

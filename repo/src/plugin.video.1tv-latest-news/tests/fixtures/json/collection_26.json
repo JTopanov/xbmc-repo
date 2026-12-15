@@ -1,0 +1,251 @@
+[
+ {
+  "id": null,
+  "type": 12,
+  "uid": 302300,
+  "material_type": "stream_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125832/big/1125832_big_72e1b327a4.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125832/little/1125832_little_72e1b327a4.jpg",
+  "title": "Время покажет. Часть 1. Выпуск от 15.12.2026",
+  "duration": null,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/vocofm"
+  },
+  "link": "/shows/vremya-pokazhet/vypuski/vremya-pokazhet-chast-1-vypusk-ot-15-12-2026",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": 1797321729,
+  "vertical_format": false,
+  "vcid": null,
+  "project_link": "/shows/vremya-pokazhet",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "stream_begin_at": 1797321729,
+  "stream_air_position_id": 306442,
+  "stream_begin_at_aek": 1797321729,
+  "category": "tvshow",
+  "project": "Время покажет"
+ },
+ {
+  "id": 897506,
+  "type": 12,
+  "uid": 302217,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/14/1125580/big/1125580_big_3c9257f576.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/14/1125580/little/1125580_little_3c9257f576.jpg",
+  "title": "Время покажет. Часть 2. Выпуск от 14.12.2026",
+  "duration": 3873,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/lzdvfq"
+  },
+  "link": "/shows/vremya-pokazhet/vypuski/vremya-pokazhet-chast-2-vypusk-ot-14-12-2026",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-14",
+  "dvr_begin_at": 1797262217,
+  "vertical_format": false,
+  "vcid": 306632,
+  "project_link": "/shows/vremya-pokazhet",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/83cd2e45-cc62-4ce3-8bd2-61f99e656196_HD-news-2026_12_14-21_12_21_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/83cd2e45-cc62-4ce3-8bd2-61f99e656196_HD-news-2026_12_14-21_12_21_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/83cd2e45-cc62-4ce3-8bd2-61f99e656196_HD-news-2026_12_14-21_12_21_350.mp4"
+   }
+  ],
+  "ads": {},
+  "show_advertising_checked": false,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/83cd2e45-cc62-4ce3-8bd2-61f99e656196_HD-news-2026_12_14-21_12_21_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/83cd2e45-cc62-4ce3-8bd2-61f99e656196_HD-news-2026_12_14-21_12_21_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306632:vcver:1:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Время покажет"
+ },
+ {
+  "id": 897386,
+  "type": 12,
+  "uid": 302165,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/14/1125356/big/1125356_big_72db9a5d8f.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/14/1125356/little/1125356_little_72db9a5d8f.jpg",
+  "title": "Время покажет. Часть 1. Выпуск от 14.12.2026",
+  "duration": 8191,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/qddgkm"
+  },
+  "link": "/shows/vremya-pokazhet/vypuski/vremya-pokazhet-chast-1-vypusk-ot-14-12-2026",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-14",
+  "dvr_begin_at": 1797235340,
+  "vertical_format": false,
+  "vcid": 306420,
+  "project_link": "/shows/vremya-pokazhet",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/d90cb366-1c00-4e81-ad2d-3a4ff1e849da_HD-news-2026_12_14-14_06_38_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/d90cb366-1c00-4e81-ad2d-3a4ff1e849da_HD-news-2026_12_14-14_06_38_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/d90cb366-1c00-4e81-ad2d-3a4ff1e849da_HD-news-2026_12_14-14_06_38_350.mp4"
+   }
+  ],
+  "ads": {},
+  "show_advertising_checked": false,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/d90cb366-1c00-4e81-ad2d-3a4ff1e849da_HD-news-2026_12_14-14_06_38_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/14/d90cb366-1c00-4e81-ad2d-3a4ff1e849da_HD-news-2026_12_14-14_06_38_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306420:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Время покажет"
+ },
+ {
+  "id": 897088,
+  "type": 12,
+  "uid": 302065,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124524/big/1124524_big_4359104524.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124524/little/1124524_little_4359104524.jpg",
+  "title": "Время покажет. Часть 2. Выпуск от 11.12.2026",
+  "duration": 3115,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/vzkeeu"
+  },
+  "link": "/shows/vremya-pokazhet/vypuski/vremya-pokazhet-chast-2-vypusk-ot-11-12-2026",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-11",
+  "dvr_begin_at": 1797003676,
+  "vertical_format": false,
+  "vcid": 306337,
+  "project_link": "/shows/vremya-pokazhet",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/ad23ec8c-a870-4497-93eb-25bcc5c5ed6c_HD-news-2026_12_11-20_57_52_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/ad23ec8c-a870-4497-93eb-25bcc5c5ed6c_HD-news-2026_12_11-20_57_52_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/ad23ec8c-a870-4497-93eb-25bcc5c5ed6c_HD-news-2026_12_11-20_57_52_350.mp4"
+   }
+  ],
+  "ads": {},
+  "show_advertising_checked": false,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/ad23ec8c-a870-4497-93eb-25bcc5c5ed6c_HD-news-2026_12_11-20_57_52_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/ad23ec8c-a870-4497-93eb-25bcc5c5ed6c_HD-news-2026_12_11-20_57_52_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306337:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Время покажет"
+ },
+ {
+  "id": 896963,
+  "type": 12,
+  "uid": 302007,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124420/big/1124420_big_0b5997c00f.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124420/little/1124420_little_0b5997c00f.jpg",
+  "title": "Время покажет. Часть 1. Выпуск от 11.12.2026",
+  "duration": 8225,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/tfdgtm"
+  },
+  "link": "/shows/vremya-pokazhet/vypuski/vremya-pokazhet-chast-1-vypusk-ot-11-12-2026",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-11",
+  "dvr_begin_at": 1796976150,
+  "vertical_format": false,
+  "vcid": 306215,
+  "project_link": "/shows/vremya-pokazhet",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/10/bf5c7087-dd5c-4dff-a169-f8b22a2de26b_HD-news-2026_12_11-14_51_32_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/10/bf5c7087-dd5c-4dff-a169-f8b22a2de26b_HD-news-2026_12_11-14_51_32_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/10/bf5c7087-dd5c-4dff-a169-f8b22a2de26b_HD-news-2026_12_11-14_51_32_350.mp4"
+   }
+  ],
+  "ads": {},
+  "show_advertising_checked": false,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/10/bf5c7087-dd5c-4dff-a169-f8b22a2de26b_HD-news-2026_12_11-14_51_32_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/10/bf5c7087-dd5c-4dff-a169-f8b22a2de26b_HD-news-2026_12_11-14_51_32_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306215:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Время покажет"
+ }
+]

@@ -1,0 +1,526 @@
+[
+ {
+  "id": 777650,
+  "type": 12,
+  "uid": 257946,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/13/1125184/big/1125184_big_427287c17c.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/13/1125184/little/1125184_little_427287c17c.jpg",
+  "title": "«Савелий Крамаров. Джентльмен удачи. Смешной до слез». Документальный фильм",
+  "duration": 3091,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/cxvozt"
+  },
+  "link": "/doc/pro-zhizn-zamechatelnyh-lyudey/dzhentlmen-udachi-smeshnoy-do-slez-k-90-letiyu-so-dnya-rozhdeniya-saveliya-kramarova-anons",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2024-10-13",
+  "dvr_begin_at": 1735895700,
+  "vertical_format": false,
+  "vcid": 279526,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 12,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_350.mp4"
+   }
+  ],
+  "ads": {
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkvm&p2=hfev"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkqw&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpksk&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpkxa&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkyo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplac&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplbq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplde&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cples&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplgg&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_,350.mp4,950.mp4,3800.mp4,8000.mp4,1_rus.vtt,.urlset/master.m3u8",
+    "subtitles": "true",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/13/ecd62af0-23a9-4d38-8704-b7c237bdf020_HD-news-2026_12_13-14_46_04_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "sources_subtitles": {
+   "src": "https://static.1tv.ru/uploads/video/material/caption/9/_original/3039_d16e53e041.vtt",
+   "label": "Русский",
+   "track": "ru",
+   "type": "text/vtt",
+   "shift": 0
+  },
+  "category": "tvshow",
+  "project": "Документальное кино"
+ },
+ {
+  "id": 895589,
+  "type": 12,
+  "uid": 301459,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124844/big/1124844_big_9eb35e44d3.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124844/little/1124844_little_9eb35e44d3.jpg",
+  "title": "«Дмитрий Бивол. Чувство дистанции». Документальный фильм",
+  "duration": 3014,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/amigrr"
+  },
+  "link": "/doc/pro-sport/dmitriy-bivol-chuvstvo-distancii-dokumentalnyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-12",
+  "dvr_begin_at": 1797088800,
+  "vertical_format": false,
+  "vcid": 306241,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkqw&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpksk&p2=hfes"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkyo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplac&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplbq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplde&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cples&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplgg&p2=hfeu"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpkxa&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkvm&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_,350.mp4,950.mp4,3800.mp4,8000.mp4,1_rus.vtt,.urlset/master.m3u8",
+    "subtitles": "true",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/3b3bd02e-3359-4102-8c8d-01c23cd81268_HD-news-2026_12_12-11_04_23_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "sources_subtitles": {
+   "src": "https://static.1tv.ru/uploads/video/material/caption/2/_original/8512_c85f168dea.vtt",
+   "label": "Русский",
+   "track": "ru",
+   "type": "text/vtt",
+   "shift": 0
+  },
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306241:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Документальное кино"
+ },
+ {
+  "id": 893535,
+  "type": 12,
+  "uid": 300656,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124803/big/1124803_big_88ba950e17.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124803/little/1124803_little_88ba950e17.jpg",
+  "title": "«Сила ароматов. Тайга». Документальный фильм",
+  "duration": 3012,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/ehvcjz"
+  },
+  "link": "/doc/pro-prirodu/sila-aromatov-tayga-dokumentalnyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-12",
+  "dvr_begin_at": 1797074624,
+  "vertical_format": false,
+  "vcid": 306238,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 12,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkqw&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpksk&p2=hfes"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkyo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplac&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplbq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplde&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cples&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplgg&p2=hfeu"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpkxa&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkvm&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_,350.mp4,950.mp4,3800.mp4,8000.mp4,1_rus.vtt,.urlset/master.m3u8",
+    "subtitles": "true",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/4354015e-b248-4aab-8ff9-5be36606d028_HD-news-2026_12_12-11_10_36_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "sources_subtitles": {
+   "src": "https://static.1tv.ru/uploads/video/material/caption/1/_original/8511_3eaf21a7e9.vtt",
+   "label": "Русский",
+   "track": "ru",
+   "type": "text/vtt",
+   "shift": 0
+  },
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306238:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Документальное кино"
+ },
+ {
+  "id": 895539,
+  "type": 12,
+  "uid": 301433,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124741/big/1124741_big_31e8179195.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124741/little/1124741_little_31e8179195.jpg",
+  "title": "«Рыжий, честный, влюбленный». Документальный фильм к 85-летию Виталия Соломина",
+  "duration": 2537,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/sevkqe"
+  },
+  "link": "/doc/pro-zhizn-zamechatelnyh-lyudey/ryzhiy-chestnyy-vlyublennyy-dokumentalnyy-film-k-85-letiyu-vitaliya-solomina",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-12",
+  "dvr_begin_at": 1797059714,
+  "vertical_format": false,
+  "vcid": 306234,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 12,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkqw&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpksk&p2=hfes"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkyo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplac&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplbq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplde&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cples&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplgg&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkvm&p2=hfev"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpkxa&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_,350.mp4,950.mp4,3800.mp4,8000.mp4,1_rus.vtt,.urlset/master.m3u8",
+    "subtitles": "true",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/12/0a150a75-eff5-436a-8099-e3216e3de6ee_HD-news-2026_12_12-08_43_47_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "sources_subtitles": {
+   "src": "https://static.1tv.ru/uploads/video/material/caption/0/_original/8510_75611c7b5d.vtt",
+   "label": "Русский",
+   "track": "ru",
+   "type": "text/vtt",
+   "shift": 0
+  },
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306234:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Документальное кино"
+ },
+ {
+  "id": 895541,
+  "type": 12,
+  "uid": 301434,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124586/big/1124586_big_64b16ea3f4.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/11/1124586/little/1124586_little_64b16ea3f4.jpg",
+  "title": "«Лиля Брик. Черно-белое и цветное». Документальный фильм",
+  "duration": 2612,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/gcyzyr"
+  },
+  "link": "/doc/pro-zhizn-zamechatelnyh-lyudey/lilya-brik-cherno-beloe-i-cvetnoe-dokumentalnyy-film",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-12-11",
+  "dvr_begin_at": 1797022200,
+  "vertical_format": false,
+  "vcid": 306235,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkqw&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpksk&p2=hfes"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkyo&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplac&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplbq&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplde&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cples&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cplgg&p2=hfeu"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpkxa&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpkvm&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_,350.mp4,950.mp4,3800.mp4,8000.mp4,1_rus.vtt,.urlset/master.m3u8",
+    "subtitles": "true",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/11/7e636bf9-ff2c-4886-afc1-a17439a35152_HD-news-2026_12_11-23_34_32_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "sources_subtitles": {
+   "src": "https://static.1tv.ru/uploads/video/material/caption/6/_original/8506_1cf0ed06e4.vtt",
+   "label": "Русский",
+   "track": "ru",
+   "type": "text/vtt",
+   "shift": 0
+  },
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306235:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Документальное кино"
+ }
+]

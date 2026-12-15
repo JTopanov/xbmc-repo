@@ -1,0 +1,1012 @@
+[
+ {
+  "id": 582017,
+  "type": 12,
+  "uid": 173780,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804848/big/804848_big_4b93fe00a8.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804848/little/804848_little_4b93fe00a8.jpg",
+  "title": "Есенин. 1 серия",
+  "duration": 3084,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/ovhhs"
+  },
+  "link": "/movies/esenin/esenin-1-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-09-28",
+  "dvr_begin_at": 1601327876,
+  "vertical_format": false,
+  "vcid": 214565,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/29/7f296049-0dd4-48cb-b875-c9961333c686_HD-news-2020_09_29-01_25_07_5163228_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/29/7f296049-0dd4-48cb-b875-c9961333c686_HD-news-2020_09_29-01_25_07_5163228_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/29/7f296049-0dd4-48cb-b875-c9961333c686_HD-news-2020_09_29-01_25_07_5163228_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 989.16,
+    "to": 989.16,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 1899.315,
+    "to": 1899.315,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/09/29/7f296049-0dd4-48cb-b875-c9961333c686_HD-news-2020_09_29-01_25_07_5163228_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/09/29/7f296049-0dd4-48cb-b875-c9961333c686_HD-news-2020_09_29-01_25_07_5163228_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 582018,
+  "type": 12,
+  "uid": 173781,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804853/big/804853_big_682d5c8dc0.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804853/little/804853_little_682d5c8dc0.jpg",
+  "title": "Есенин. 2 серия",
+  "duration": 3104,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/dzkyc"
+  },
+  "link": "/movies/esenin/esenin-2-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-09-29",
+  "dvr_begin_at": 1601414193,
+  "vertical_format": false,
+  "vcid": 214587,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/30/13b83884-6f06-4395-8312-e04a3ccdf428_HD-news-2020_09_30-01_21_32_3502915_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/30/13b83884-6f06-4395-8312-e04a3ccdf428_HD-news-2020_09_30-01_21_32_3502915_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/09/30/13b83884-6f06-4395-8312-e04a3ccdf428_HD-news-2020_09_30-01_21_32_3502915_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 993.28,
+    "to": 993.28,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 1853.08,
+    "to": 1853.08,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/09/30/13b83884-6f06-4395-8312-e04a3ccdf428_HD-news-2020_09_30-01_21_32_3502915_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/09/30/13b83884-6f06-4395-8312-e04a3ccdf428_HD-news-2020_09_30-01_21_32_3502915_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 582019,
+  "type": 12,
+  "uid": 173782,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804871/big/804871_big_49b1b9c2c9.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804871/little/804871_little_49b1b9c2c9.jpg",
+  "title": "Есенин. 3 серия",
+  "duration": 3115,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/nrmut"
+  },
+  "link": "/movies/esenin/esenin-3-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-09-30",
+  "dvr_begin_at": 1601500844,
+  "vertical_format": false,
+  "vcid": 214609,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/01/ec6460a9-483d-4e37-8266-ebdf76569fb5_Esenin-20200930_3790019_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/01/ec6460a9-483d-4e37-8266-ebdf76569fb5_Esenin-20200930_3790019_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/01/ec6460a9-483d-4e37-8266-ebdf76569fb5_Esenin-20200930_3790019_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 963.36,
+    "to": 963.36,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2186.46,
+    "to": 2186.46,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/01/ec6460a9-483d-4e37-8266-ebdf76569fb5_Esenin-20200930_3790019_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/01/ec6460a9-483d-4e37-8266-ebdf76569fb5_Esenin-20200930_3790019_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 582021,
+  "type": 12,
+  "uid": 173783,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804857/big/804857_big_a3492591d7.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804857/little/804857_little_a3492591d7.jpg",
+  "title": "Есенин. 4 серия",
+  "duration": 3105,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/qkiev"
+  },
+  "link": "/movies/esenin/esenin-4-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-01",
+  "dvr_begin_at": 1601587073,
+  "vertical_format": false,
+  "vcid": 214631,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/02/1aac1b31-d9d7-48c7-8f47-0e68d673c8c5_esenin-4-20201001_8463616_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/02/1aac1b31-d9d7-48c7-8f47-0e68d673c8c5_esenin-4-20201001_8463616_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/02/1aac1b31-d9d7-48c7-8f47-0e68d673c8c5_esenin-4-20201001_8463616_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 1083.88,
+    "to": 1083.88,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2043.52,
+    "to": 2043.52,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/02/1aac1b31-d9d7-48c7-8f47-0e68d673c8c5_esenin-4-20201001_8463616_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/02/1aac1b31-d9d7-48c7-8f47-0e68d673c8c5_esenin-4-20201001_8463616_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 583050,
+  "type": 12,
+  "uid": 174283,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804858/big/804858_big_19d5995b9f.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804858/little/804858_little_19d5995b9f.jpg",
+  "title": "Есенин. 5 серия",
+  "duration": 2998,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/dvukd"
+  },
+  "link": "/movies/esenin/esenin-5-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-06",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/07/bb4d323d-6f11-4079-989b-41be1a12f946_HD-news-2020_10_07-01_59_17_2592354_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/07/bb4d323d-6f11-4079-989b-41be1a12f946_HD-news-2020_10_07-01_59_17_2592354_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/07/bb4d323d-6f11-4079-989b-41be1a12f946_HD-news-2020_10_07-01_59_17_2592354_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 1179.346,
+    "to": 1179.346,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2039.523,
+    "to": 2039.523,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/07/bb4d323d-6f11-4079-989b-41be1a12f946_HD-news-2020_10_07-01_59_17_2592354_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/07/bb4d323d-6f11-4079-989b-41be1a12f946_HD-news-2020_10_07-01_59_17_2592354_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 583052,
+  "type": 12,
+  "uid": 174284,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804859/big/804859_big_9282ae43a5.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804859/little/804859_little_9282ae43a5.jpg",
+  "title": "Есенин. 6 серия",
+  "duration": 2875,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/eefcx"
+  },
+  "link": "/movies/esenin/esenin-6-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-07",
+  "dvr_begin_at": 1602106477,
+  "vertical_format": false,
+  "vcid": 214798,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/08/f2963821-51ac-47b2-a423-76d66d05d8b7_HD-news-2020_10_08-01_35_51_6219665_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/08/f2963821-51ac-47b2-a423-76d66d05d8b7_HD-news-2020_10_08-01_35_51_6219665_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/08/f2963821-51ac-47b2-a423-76d66d05d8b7_HD-news-2020_10_08-01_35_51_6219665_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 835.5,
+    "to": 835.5,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 1956.7,
+    "to": 1956.7,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/08/f2963821-51ac-47b2-a423-76d66d05d8b7_HD-news-2020_10_08-01_35_51_6219665_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/08/f2963821-51ac-47b2-a423-76d66d05d8b7_HD-news-2020_10_08-01_35_51_6219665_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 583053,
+  "type": 12,
+  "uid": 174285,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804860/big/804860_big_0bc61a517b.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804860/little/804860_little_0bc61a517b.jpg",
+  "title": "Есенин. 7 серия",
+  "duration": 3004,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/zgzpv"
+  },
+  "link": "/movies/esenin/esenin-7-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-08",
+  "dvr_begin_at": 1602191856,
+  "vertical_format": false,
+  "vcid": 214820,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/09/e27c6081-3207-47bf-b9e2-60693d96d224_Esenin-20201008_2281658_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/09/e27c6081-3207-47bf-b9e2-60693d96d224_Esenin-20201008_2281658_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/09/e27c6081-3207-47bf-b9e2-60693d96d224_Esenin-20201008_2281658_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 833.56,
+    "to": 833.56,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 1732.62,
+    "to": 1732.62,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/09/e27c6081-3207-47bf-b9e2-60693d96d224_Esenin-20201008_2281658_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/09/e27c6081-3207-47bf-b9e2-60693d96d224_Esenin-20201008_2281658_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 584272,
+  "type": 12,
+  "uid": 174924,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804861/big/804861_big_2a7cf15ad0.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804861/little/804861_little_2a7cf15ad0.jpg",
+  "title": "Есенин. 8 серия",
+  "duration": 3117,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/lpqrd"
+  },
+  "link": "/movies/esenin/esenin-8-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-13",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": 214989,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/14/0f714e7f-f938-43fa-925c-8b90a8cfbb68_HD-news-2020_10_14-01_16_33_3770196_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/14/0f714e7f-f938-43fa-925c-8b90a8cfbb68_HD-news-2020_10_14-01_16_33_3770196_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/14/0f714e7f-f938-43fa-925c-8b90a8cfbb68_HD-news-2020_10_14-01_16_33_3770196_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 820.5,
+    "to": 820.5,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2039.6,
+    "to": 2039.6,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/14/0f714e7f-f938-43fa-925c-8b90a8cfbb68_HD-news-2020_10_14-01_16_33_3770196_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/14/0f714e7f-f938-43fa-925c-8b90a8cfbb68_HD-news-2020_10_14-01_16_33_3770196_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 584273,
+  "type": 12,
+  "uid": 174925,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804862/big/804862_big_2346a2215e.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804862/little/804862_little_2346a2215e.jpg",
+  "title": "Есенин. 9 серия",
+  "duration": 3079,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/gvabv"
+  },
+  "link": "/movies/esenin/esenin-9-seriya",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-14",
+  "dvr_begin_at": 1602709900,
+  "vertical_format": false,
+  "vcid": 215013,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/15/b3c48511-b184-4c20-a873-723ad01b02e8_HD-news-2020_10_15-01_18_57_8782868_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/15/b3c48511-b184-4c20-a873-723ad01b02e8_HD-news-2020_10_15-01_18_57_8782868_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/15/b3c48511-b184-4c20-a873-723ad01b02e8_HD-news-2020_10_15-01_18_57_8782868_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 1002.72,
+    "to": 1002.72,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2050.96,
+    "to": 2050.96,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/15/b3c48511-b184-4c20-a873-723ad01b02e8_HD-news-2020_10_15-01_18_57_8782868_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/15/b3c48511-b184-4c20-a873-723ad01b02e8_HD-news-2020_10_15-01_18_57_8782868_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ },
+ {
+  "id": 584275,
+  "type": 12,
+  "uid": 174927,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804863/big/804863_big_7d38918a7b.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2023/07/04/804863/little/804863_little_7d38918a7b.jpg",
+  "title": "Есенин. 10 и 11 серии",
+  "duration": 5970,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/rvbxh"
+  },
+  "link": "/movies/esenin/esenin-10-i-11-serii",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2020-10-15",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 16,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/16/2ff53df2-7884-4c67-8862-e419502c3676_HD-news-2020_10_16-02_36_50_1681727_cut_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/16/2ff53df2-7884-4c67-8862-e419502c3676_HD-news-2020_10_16-02_36_50_1681727_cut_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2020/10/16/2ff53df2-7884-4c67-8862-e419502c3676_HD-news-2020_10_16-02_36_50_1681727_cut_350.mp4"
+   }
+  ],
+  "ads": {
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddz&p2=hfev"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdei&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpden&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdet&p2=hfeu"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdez&p2=hfeu"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddl&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddq&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpdee&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [
+   {
+    "action": "force_seek",
+    "from": 1076.8,
+    "to": 1076.8,
+    "color": "pink",
+    "prepend": "midroll"
+   },
+   {
+    "action": "force_seek",
+    "from": 2083.25,
+    "to": 2083.25,
+    "color": "pink",
+    "prepend": "midroll"
+   }
+  ],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/16/2ff53df2-7884-4c67-8862-e419502c3676_HD-news-2020_10_16-02_36_50_1681727_cut_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2020/10/16/2ff53df2-7884-4c67-8862-e419502c3676_HD-news-2020_10_16-02_36_50_1681727_cut_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": null
+ }
+]

@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Server: QRATOR
+Date: Tue, 15 Dec 2026 10:38:38 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=15
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-pathname: /news/issue
+Access-Control-Allow-Headers: *
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

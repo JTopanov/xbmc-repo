@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Server: QRATOR
+Date: Tue, 15 Dec 2026 10:39:06 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=15
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+Access-Control-Allow-Headers: *
+x-pathname: /sport
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+
+PI sport?all  status=200 redirects=0 final=https://www.1tv.ru/sport?all size=342851 ip=178.248.233.188

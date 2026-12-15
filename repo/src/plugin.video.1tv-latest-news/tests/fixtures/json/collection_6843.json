@@ -1,0 +1,385 @@
+[
+ {
+  "id": 895900,
+  "type": 12,
+  "uid": 301596,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/13/1125189/big/1125189_big_6bba46055b.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/13/1125189/little/1125189_little_6bba46055b.jpg",
+  "title": "Россия — Казахстан. Кубок Первого канала по хоккею 2026. Полная видеозапись игры",
+  "duration": 7593,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/dnhuji"
+  },
+  "link": "/sport/kubok-pervogo-kanala-po-hokkeyu/kubok-2026/rossiya-kazahstan-kubok-pervogo-kanala-po-hokkeyu-2026-polnaya-videozapis-igry",
+  "date_expiration": "2027-12-10T23:55:00.000+03:00",
+  "available_to_subscribers": false,
+  "date_air": "2026-12-13",
+  "dvr_begin_at": 1797165000,
+  "vertical_format": false,
+  "vcid": 306261,
+  "project_link": "/sport/kubok-pervogo-kanala-po-hokkeyu",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 0,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/ac409dd0-f398-4925-be50-8d9c96d38cf4_20261213_Hokkey2_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/ac409dd0-f398-4925-be50-8d9c96d38cf4_20261213_Hokkey2_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/ac409dd0-f398-4925-be50-8d9c96d38cf4_20261213_Hokkey2_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmcq&p2=hfes&puid26=&puid31=&puid60="
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmdg&p2=hfes&puid26=&puid31=&puid60="
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmgy&p2=hfet&puid26=&puid31=&puid60="
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmem&p2=hfeu&puid26=&puid31=&puid60="
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmfc&p2=hfeu&puid26=&puid31=&puid60="
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmgi&p2=hfev&puid26=&puid31=&puid60="
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306261:vcver:1:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Кубок Первого канала по хоккею"
+ },
+ {
+  "id": 895902,
+  "type": 12,
+  "uid": 301597,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/03/1121849/big/1121849_big_90cca2e2e1.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/03/1121849/little/1121849_little_90cca2e2e1.jpg",
+  "title": "Дмитрий Бивол — Каллум Смит. Бокс. WBA, WBO, IBF и The Ring в полутяжелом весе. Полная видеозапись поединка",
+  "duration": 5559,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/sxywmk"
+  },
+  "link": "/sport/dmitriy-bivol-vs-kallum-smit/dmitriy-bivol-kallum-smit-boks-wba-wbo-ibf-i-the-ring-v-polutyazhelom-vese-polnaya-videozapis-poedinka",
+  "date_expiration": "2027-12-11T23:55:00.000+03:00",
+  "available_to_subscribers": false,
+  "date_air": "2026-12-12",
+  "dvr_begin_at": 1797092408,
+  "vertical_format": false,
+  "vcid": 306242,
+  "project_link": "/sport/dmitriy-bivol-vs-kallum-smit",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 0,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/daf773d7-a47c-4257-8704-ada7d32d5438_HD-news-2026_12_12-20_58_06_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/daf773d7-a47c-4257-8704-ada7d32d5438_HD-news-2026_12_12-20_58_06_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/daf773d7-a47c-4257-8704-ada7d32d5438_HD-news-2026_12_12-20_58_06_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqora&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorb&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorc&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqork&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqord&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqore&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorf&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorg&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorh&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqori&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorj&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306242:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Бокс на Первом"
+ },
+ {
+  "id": 895899,
+  "type": 12,
+  "uid": 301595,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124851/big/1124851_big_75aa330c23.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/12/1124851/little/1124851_little_75aa330c23.jpg",
+  "title": "Россия — Белоруссия. Кубок Первого канала по хоккею 2026. Полная видеозапись игры",
+  "duration": 7794,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/caiuuo"
+  },
+  "link": "/sport/kubok-pervogo-kanala-po-hokkeyu/kubok-2026/rossiya-belorussiya-kubok-pervogo-kanala-po-hokkeyu-2026-polnaya-videozapis-igry",
+  "date_expiration": "2027-12-10T23:55:00.000+03:00",
+  "available_to_subscribers": false,
+  "date_air": "2026-12-12",
+  "dvr_begin_at": 1797078608,
+  "vertical_format": false,
+  "vcid": 306239,
+  "project_link": "/sport/kubok-pervogo-kanala-po-hokkeyu",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 0,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/99830571-9404-41c1-93bd-5998b2d3f110_HD-news-2026_12_12-18_04_06_GEOBLOCK_RU__3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/99830571-9404-41c1-93bd-5998b2d3f110_HD-news-2026_12_12-18_04_06_GEOBLOCK_RU__950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/03/99830571-9404-41c1-93bd-5998b2d3f110_HD-news-2026_12_12-18_04_06_GEOBLOCK_RU__350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmcq&p2=hfes&puid26=&puid31=&puid60="
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmdg&p2=hfes&puid26=&puid31=&puid60="
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmgy&p2=hfet&puid26=&puid31=&puid60="
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmem&p2=hfeu&puid26=&puid31=&puid60="
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmfc&p2=hfeu&puid26=&puid31=&puid60="
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=ctmgi&p2=hfev&puid26=&puid31=&puid60="
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_,350,950,3800,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2022/04/26/92e9440e-4822-4a2d-8f08-676f009c454a_1920_1080region_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "tns_heartbeat": "https://www.tns-counter.ru/V13a**catid:17:vcid:306239:vcver:0:fts:[FTS]:vts:[VTS]:evtp:1:dvtp:[DeviceTypeNumber]**1tv_tv/ru/UTF-8/tmsec=1tv_tv-hb30/",
+  "category": "tvshow",
+  "project": "Кубок Первого канала по хоккею"
+ },
+ {
+  "id": 892432,
+  "type": 12,
+  "uid": 300208,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/11/15/1116024/big/1116024_big_6a281f6ad1.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/11/15/1116024/little/1116024_little_6a281f6ad1.jpg",
+  "title": "Пары. Произвольная программа. Омск. Гран-при России по фигурному катанию 2026/27",
+  "duration": 4824,
+  "sharing": {
+   "link": "https://www.1tv.ru/-/dzbojx"
+  },
+  "link": "/sport/gran-pri-rossii-po-figurnomu-kataniyu-2026-27/proizvolnaya-programma/pary-proizvolnaya-programma-omsk-gran-pri-rossii-po-figurnomu-kataniyu-2026-27",
+  "date_expiration": null,
+  "available_to_subscribers": false,
+  "date_air": "2026-11-15",
+  "dvr_begin_at": null,
+  "vertical_format": false,
+  "vcid": null,
+  "project_link": "/sport/gran-pri-rossii-po-figurnomu-kataniyu-2026-27",
+  "embed_allowed": "DENIED",
+  "partner_sites": [],
+  "age_restriction": 0,
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/11/10/55ba2341-8a4c-4352-81f7-89cd87f9dc4d_HD-news-2026_11_15-17_14_55_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/11/10/55ba2341-8a4c-4352-81f7-89cd87f9dc4d_HD-news-2026_11_15-17_14_55_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/11/10/55ba2341-8a4c-4352-81f7-89cd87f9dc4d_HD-news-2026_11_15-17_14_55_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqora&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorb&p2=hfes"
+    },
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorc&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqork&p2=hfet"
+    }
+   ],
+   "midroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqord&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqore&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorf&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorg&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqorh&p2=hfeu;\r\nhttps://yandex.ru/ads/adfox/246091/getCode?p1=cqori&p2=hfeu"
+    }
+   ],
+   "pauseroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cqorj&p2=hfev"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [
+   {
+    "name": "Первая разминка",
+    "from": 1.0,
+    "to": 425.0
+   },
+   {
+    "name": "Анастасия Гиричева — Иван Долгодворов",
+    "from": 426.0,
+    "to": 716.0
+   },
+   {
+    "name": "Алена Кривоносова — Андрей Анисимов",
+    "from": 717.0,
+    "to": 1188.0
+   },
+   {
+    "name": "Юлия Филимонова — Андрей Шадерков",
+    "from": 1189.0,
+    "to": 1646.0
+   },
+   {
+    "name": "Алиса Блинникова — Алексей Карпов",
+    "from": 1647.0,
+    "to": 2123.0
+   },
+   {
+    "name": "Вторая разминка",
+    "from": 2124.0,
+    "to": 2542.0
+   },
+   {
+    "name": "Юлия Артемьева — Алексей Брюханов",
+    "from": 2543.0,
+    "to": 2985.0
+   },
+   {
+    "name": "Анна Карпук — Илья Миронов",
+    "from": 2986.0,
+    "to": 3470.0
+   },
+   {
+    "name": "Анастасия Мухортова — Дмитрий Евгеньев",
+    "from": 3471.0,
+    "to": 3941.0
+   },
+   {
+    "name": "Таисия Щербинина — Артем Петров",
+    "from": 3942.0,
+    "to": 4473.0
+   },
+   {
+    "name": "Интервью Таисии Щербининой и Артема Петрова",
+    "from": 4474.0,
+    "to": 4824.0
+   }
+  ],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/11/10/55ba2341-8a4c-4352-81f7-89cd87f9dc4d_HD-news-2026_11_15-17_14_55_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/11/10/55ba2341-8a4c-4352-81f7-89cd87f9dc4d_HD-news-2026_11_15-17_14_55_950.mp4",
+    "type": "video/mp4"
+   }
+  ],
+  "category": "tvshow",
+  "project": "Гран-при России по фигурному катанию 2026/27"
+ }
+]

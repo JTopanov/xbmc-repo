@@ -1,0 +1,26 @@
+HTTP/1.1 302 Moved Temporarily
+Server: QRATOR
+Date: Tue, 15 Dec 2026 10:38:38 GMT
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=15
+Location: https://www.1tv.ru/shows/all
+Access-Control-Allow-Headers: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+HTTP/1.1 200 OK
+Server: QRATOR
+Date: Tue, 15 Dec 2026 10:38:39 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Keep-Alive: timeout=15
+x-pathname: /shows/all
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+Vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Access-Control-Allow-Headers: *
+

@@ -1,0 +1,531 @@
+[
+ {
+  "id": 897650,
+  "type": 11,
+  "uid": 561646,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125845/big/1125845_big_caabade3d7.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125845/little/1125845_little_caabade3d7.jpg",
+  "title": "В Москве образовались девятибалльные пробки из-за сильнейшего снегопада",
+  "duration": 47,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561646"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/e64b41eb-a667-40b7-86eb-7a9740e9f7bc_HD-news-2026_12_15-12_10_54_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/e64b41eb-a667-40b7-86eb-7a9740e9f7bc_HD-news-2026_12_15-12_10_54_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/e64b41eb-a667-40b7-86eb-7a9740e9f7bc_HD-news-2026_12_15-12_10_54_350.mp4"
+   }
+  ],
+  "ads": {
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ],
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/e64b41eb-a667-40b7-86eb-7a9740e9f7bc_HD-news-2026_12_15-12_10_54_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/e64b41eb-a667-40b7-86eb-7a9740e9f7bc_HD-news-2026_12_15-12_10_54_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897651,
+  "type": 11,
+  "uid": 561647,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125849/big/1125849_big_22088bd9f0.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125849/little/1125849_little_22088bd9f0.jpg",
+  "title": "Сотрудники ФСБ в Евпатории задержали двух украинских агентов",
+  "duration": 43,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561647"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/28c3a7f8-036f-45c3-a81b-82a2c583533f_HD-news-2026_12_15-12_14_44_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/28c3a7f8-036f-45c3-a81b-82a2c583533f_HD-news-2026_12_15-12_14_44_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/28c3a7f8-036f-45c3-a81b-82a2c583533f_HD-news-2026_12_15-12_14_44_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/28c3a7f8-036f-45c3-a81b-82a2c583533f_HD-news-2026_12_15-12_14_44_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/28c3a7f8-036f-45c3-a81b-82a2c583533f_HD-news-2026_12_15-12_14_44_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897652,
+  "type": 11,
+  "uid": 561648,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125850/big/1125850_big_e4ef7a707d.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125850/little/1125850_little_e4ef7a707d.jpg",
+  "title": "В Минобороны РФ подтвердили новые удары по украинским военным тылам",
+  "duration": 59,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561648"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/f3ec2313-0baf-49a3-825f-1387ed178309_HD-news-2026_12_15-12_18_35_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/f3ec2313-0baf-49a3-825f-1387ed178309_HD-news-2026_12_15-12_18_35_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/f3ec2313-0baf-49a3-825f-1387ed178309_HD-news-2026_12_15-12_18_35_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/f3ec2313-0baf-49a3-825f-1387ed178309_HD-news-2026_12_15-12_18_35_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/f3ec2313-0baf-49a3-825f-1387ed178309_HD-news-2026_12_15-12_18_35_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897653,
+  "type": 11,
+  "uid": 561649,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125851/big/1125851_big_b28ca6e9d0.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125851/little/1125851_little_b28ca6e9d0.jpg",
+  "title": "Мюнхенская конференция по безопасности становится рупором русофобии, заявили в СВР",
+  "duration": 38,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561649"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/49a9c386-d637-4870-adad-a5dc2f4e2791_HD-news-2026_12_15-12_21_58_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/49a9c386-d637-4870-adad-a5dc2f4e2791_HD-news-2026_12_15-12_21_58_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/49a9c386-d637-4870-adad-a5dc2f4e2791_HD-news-2026_12_15-12_21_58_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/49a9c386-d637-4870-adad-a5dc2f4e2791_HD-news-2026_12_15-12_21_58_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/49a9c386-d637-4870-adad-a5dc2f4e2791_HD-news-2026_12_15-12_21_58_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897654,
+  "type": 11,
+  "uid": 561650,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125858/big/1125858_big_be9fc00ae7.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125858/little/1125858_little_be9fc00ae7.jpg",
+  "title": "15 декабря в России — День памяти журналистов, погибших при исполнении профессиональных обязанностей",
+  "duration": 277,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561650"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/65588630-bfcb-4992-9d60-b924c48ea716_HD-news-2026_12_15-12_24_01_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/65588630-bfcb-4992-9d60-b924c48ea716_HD-news-2026_12_15-12_24_01_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/65588630-bfcb-4992-9d60-b924c48ea716_HD-news-2026_12_15-12_24_01_350.mp4"
+   }
+  ],
+  "ads": {},
+  "show_advertising_checked": false,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/65588630-bfcb-4992-9d60-b924c48ea716_HD-news-2026_12_15-12_24_01_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/65588630-bfcb-4992-9d60-b924c48ea716_HD-news-2026_12_15-12_24_01_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897668,
+  "type": 11,
+  "uid": 561656,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125859/big/1125859_big_c6bb8fa6da.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125859/little/1125859_little_c6bb8fa6da.jpg",
+  "title": "Многоцелевая атомная подлодка «Пермь» проекта «Ясень-М» прибыла в пункт базирования на Северном флоте",
+  "duration": 48,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561656"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/b64e72ee-ba39-4df3-bc22-26763b751974_HD-news-2026_12_15-12_25_59_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/b64e72ee-ba39-4df3-bc22-26763b751974_HD-news-2026_12_15-12_25_59_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/b64e72ee-ba39-4df3-bc22-26763b751974_HD-news-2026_12_15-12_25_59_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/b64e72ee-ba39-4df3-bc22-26763b751974_HD-news-2026_12_15-12_25_59_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/b64e72ee-ba39-4df3-bc22-26763b751974_HD-news-2026_12_15-12_25_59_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897671,
+  "type": 11,
+  "uid": 561658,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125860/big/1125860_big_180da87ff2.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125860/little/1125860_little_180da87ff2.jpg",
+  "title": "В Минобороны получили новую партию истребителей-бомбардировщиков Су-34",
+  "duration": 31,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561658"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/1259a7a1-e3c6-45c9-bac8-bc1d43fa3583_HD-news-2026_12_15-12_28_49_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/1259a7a1-e3c6-45c9-bac8-bc1d43fa3583_HD-news-2026_12_15-12_28_49_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/1259a7a1-e3c6-45c9-bac8-bc1d43fa3583_HD-news-2026_12_15-12_28_49_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/1259a7a1-e3c6-45c9-bac8-bc1d43fa3583_HD-news-2026_12_15-12_28_49_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/1259a7a1-e3c6-45c9-bac8-bc1d43fa3583_HD-news-2026_12_15-12_28_49_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897626,
+  "type": 11,
+  "uid": 561639,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125862/big/1125862_big_9721c2a909.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125862/little/1125862_little_9721c2a909.jpg",
+  "title": "Выпуск новостей в 12:00 от 15.12.2026",
+  "duration": 922,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561639"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/64899d0e-3f6b-4419-bd0a-cdc6fad2c0d1_HD-news-2026_12_15-12_17_24_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/64899d0e-3f6b-4419-bd0a-cdc6fad2c0d1_HD-news-2026_12_15-12_17_24_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/64899d0e-3f6b-4419-bd0a-cdc6fad2c0d1_HD-news-2026_12_15-12_17_24_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/64899d0e-3f6b-4419-bd0a-cdc6fad2c0d1_HD-news-2026_12_15-12_17_24_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/64899d0e-3f6b-4419-bd0a-cdc6fad2c0d1_HD-news-2026_12_15-12_17_24_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ },
+ {
+  "id": 897647,
+  "type": 11,
+  "uid": 561645,
+  "material_type": "video_material",
+  "poster": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125844/big/1125844_big_863ee8c463.jpg",
+  "poster_thumb": "https://static.1tv.ru/uploads/video/material/splash/2026/12/15/1125844/little/1125844_little_863ee8c463.jpg",
+  "title": "В центре внимания энергетика и инновации: стартовал второй день саммита G20",
+  "duration": 285,
+  "sharing": {
+   "link": "https://www.1tv.ru/n/561645"
+  },
+  "link": "/news",
+  "date_expiration": null,
+  "available_to_subscribers": null,
+  "date_air": "2026-12-15",
+  "dvr_begin_at": null,
+  "vertical_format": null,
+  "vcid": 306443,
+  "embed_allowed": "ALL",
+  "mbr": [
+   {
+    "name": "hd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/fdbfce15-ac50-4941-9248-bb25dbf53749_HD-news-2026_12_15-12_08_17_3800.mp4"
+   },
+   {
+    "name": "sd",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/fdbfce15-ac50-4941-9248-bb25dbf53749_HD-news-2026_12_15-12_08_17_950.mp4"
+   },
+   {
+    "name": "ld",
+    "src": "//balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/fdbfce15-ac50-4941-9248-bb25dbf53749_HD-news-2026_12_15-12_08_17_350.mp4"
+   }
+  ],
+  "ads": {
+   "preroll": [
+    {
+     "vast": "https://yandex.ru/ads/adfox/246091/getCode?p1=cpddn&p2=hfes"
+    }
+   ],
+   "postroll": [
+    {
+     "vast": "http://yandex.ru/ads/adfox/246091/getCode?p1=cpdeg&p2=hfet"
+    }
+   ]
+  },
+  "show_advertising_checked": true,
+  "timeline_actions": [],
+  "episodes": [],
+  "sources": [
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/fdbfce15-ac50-4941-9248-bb25dbf53749_HD-news-2026_12_15-12_08_17_,350,950,3800,8000,.mp4.urlset/master.m3u8",
+    "type": "application/x-mpegURL"
+   },
+   {
+    "src": "https://balancer-vod.1tv.ru/video/multibitrate/video/2026/12/15/fdbfce15-ac50-4941-9248-bb25dbf53749_HD-news-2026_12_15-12_08_17_950.mp4",
+    "type": "video/mp4"
+   }
+  ]
+ }
+]
