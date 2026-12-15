@@ -14,7 +14,7 @@ are both seen by 1tv.ru as Bulgaria: `www.1tv.ru/current_geo_region_code` → `2
 | Doc | **works** | `/doc` 200; 11 topic collections; samples 206 from both |
 | Series | **works** (some episodes external) | `/movies/serialy-1` 200 + `api.1tv.ru/www/v1/collection/5839` 200 → 84 series; e.g. «Участок» 12 episodes, 206. Some series publish later episodes only on `kino.1tv.ru` (`external_material`, e.g. «Мосгаз» 2–8); these are skipped with a notification. One run on the Pi hit a 20 s read timeout; three reruns took 1.1–1.6 s |
 | Sport | **works, some videos blocked** | `/sport?all` 200; 6 video collections; figure skating etc. 206; full match recordings marked `GEOBLOCK_RU` (3 of 48 in "Записи трансляций") are redirected to the region placeholder |
-| Прямой эфир (new in 2.3.1) | **works** | Root-menu item, resolved when played: `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` (the source of `www.1tv.ru/live`, page 200) → `cdn2.1internet.tv/dash-live2/…/1tvdash.mpd` 200, no DRM, played via InputStream Adaptive. On the Pi with Kodi's Python: resolved in 0.2 s, no traceback |
+| Прямой эфир (new in 2.3.1) | **works (played in Kodi)** | Root-menu item, resolved when played: `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` (the source of `www.1tv.ru/live`, page 200) → `cdn2.1internet.tv/dash-live2/…/1tvdash.mpd` 200, no DRM, played via InputStream Adaptive. On the Pi with Kodi's Python: resolved in 0.2 s, no traceback |
 | Live/DVR items (`stream_material`) | **works (manifest + segments reachable)** | 2.2.0's `https://edge2.1internet.tv/dash-live11/…/1tvdash.mpd`: connection timeout (laptop) / `Failed to connect … port 443` (Pi). New: manifest from `stream.1tv.ru/api/playlist/1tvch-v1_as_array.json` → MPD 200, no DRM, init + media segment 206 from both |
 
 **In Kodi itself (task F): works.** JSON-RPC at `http://kodi:8088/jsonrpc` answers **HTTP 401**
@@ -38,6 +38,18 @@ sections: kodi.log had no run of the add-on after the update and Kodi had writte
 `__pycache__`, so Kodi was showing its cached copy of the 2.3.0 main menu. 2.3.2 marks the
 main menu as not cacheable and logs `Main menu, version …` each time it is built, so the
 log shows which version Kodi ran.
+
+2.3.2 did not appear either, even after disabling and enabling the add-on; after **you
+restarted Kodi** (14:46) the menu showed *Прямой эфир* and the live channel played. kodi.log:
+`Main menu, version 2.3.2` → `VideoPlayer::OpenFile: plugin://plugin.video.1tv-latest-news/?mode=live`
+→ `inputstream.adaptive: Manifest successfully parsed (… Streams in first period: 3, Type: live)`,
+1920x1080 H.264 + AAC stereo, no error, no traceback. Two harmless warnings from InputStream
+Adaptive: `manifest_type` property deprecated (it detects DASH itself from Kodi 22; kept for
+Kodi 19/20) and `<UTCTiming> not supported`. Right after the restart, before the network
+was up (clock not yet synced, logged as 2024-02-27), one start of the live item failed
+cleanly: `Name or service not known` → notification "The live stream is not available now",
+no traceback. Lesson: after replacing a Python add-on of the same id, Kodi 21 may need a restart
+before it shows the new menu.
 
 ## What was broken and why (task B)
 
