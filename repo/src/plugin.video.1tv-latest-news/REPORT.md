@@ -164,7 +164,7 @@ open as folders.
   there was nothing to back up then.
 - The backup of 2.3.0 (`/storage/plugin.video.1tv-latest-news.bak-20261215/`) was deleted
   at your request; there is no backup on the Pi now.
-- Nothing else was changed: no restart, no settings, no other add-ons. Temporary test files
+- Nothing else was changed by me: no restart (you restarted Kodi once yourself), no settings, no other add-ons. Temporary test files
   (in the add-on folder, and `/tmp/live_mpd_url` for the live check) were removed again.
 - Go back to an older version: install its zip from this repo's history (*Add-ons → Install
   from zip file*), e.g. `git archive --format=zip --prefix=plugin.video.1tv-latest-news/ a4cd6c5`
